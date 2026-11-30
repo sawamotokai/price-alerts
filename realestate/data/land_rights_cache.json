@@ -5254,7 +5254,7 @@
     },
     "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22049642/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:34.714535+00:00",
+      "checked_at": "2026-11-30T23:28:21.241069+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
@@ -5276,7 +5276,7 @@
     },
     "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22055090/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:43.351791+00:00",
+      "checked_at": "2026-11-30T23:29:14.822106+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造2階建",
@@ -5318,9 +5318,20 @@
       "label": "所有権",
       "status": "freehold"
     },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22061147/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:47.635623+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造 地上3階",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22061147/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
     "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22064365/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:46.586978+00:00",
+      "checked_at": "2026-11-30T23:29:08.197476+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造2階建",
@@ -5331,7 +5342,7 @@
     },
     "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22065510/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:46.360497+00:00",
+      "checked_at": "2026-11-30T23:28:58.927504+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
@@ -6403,6 +6414,61 @@
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造2階建",
       "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22297829/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22301596/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:57.547758+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント RC3階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22301596/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22304348/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:58.523264+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22304348/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22306738/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:55.668148+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22306738/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22307678/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:16.103260+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22307678/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22310258/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:22.012961+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造2階地下1階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22310258/",
       "http_status": 200,
       "label": "所有権",
       "status": "freehold"
@@ -12590,7 +12656,7 @@
     },
     "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_21801816/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:30.150622+00:00",
+      "checked_at": "2026-11-30T23:29:16.453287+00:00",
       "classifier_version": 4,
       "error": "HTTP 404",
       "evidence": null,
@@ -14581,7 +14647,7 @@
     },
     "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22046973/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:36.115698+00:00",
+      "checked_at": "2026-11-30T23:28:14.099183+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント RC2階地下1階建",
@@ -14669,7 +14735,7 @@
     },
     "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22058234/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:48.505274+00:00",
+      "checked_at": "2026-11-30T23:29:09.189505+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
@@ -14735,7 +14801,7 @@
     },
     "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22063223/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:45.828679+00:00",
+      "checked_at": "2026-11-30T23:28:54.057042+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造2階建",
@@ -14757,7 +14823,7 @@
     },
     "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22066331/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:43.119835+00:00",
+      "checked_at": "2026-11-30T23:28:29.582126+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
@@ -16779,6 +16845,17 @@
       "label": "所有権",
       "status": "freehold"
     },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22287647/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:54.316248+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22287647/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
     "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22287935/": {
       "attempts": 1,
       "checked_at": "2026-11-28T18:18:15.960096+00:00",
@@ -16918,6 +16995,83 @@
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
       "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22299272/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22299321/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:24.442613+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22299321/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22301722/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:08.138274+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22301722/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22304294/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:18.343394+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造2階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22304294/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22305313/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:34.395249+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22305313/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22305972/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:57.981330+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造2階地下1階建一部RC",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22305972/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22307256/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:14.458280+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22307256/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22309495/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:04.389085+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造2階地下1階建（BF工法）一部鉄骨",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22309495/",
       "http_status": 200,
       "label": "所有権",
       "status": "freehold"
@@ -21405,6 +21559,17 @@
       "label": "所有権",
       "status": "freehold"
     },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22008175/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:33.830650+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22008175/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
     "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22012340/": {
       "attempts": 1,
       "checked_at": "2026-10-24T14:05:03.277258+00:00",
@@ -21671,7 +21836,7 @@
     },
     "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22061495/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:32.239416+00:00",
+      "checked_at": "2026-11-30T23:28:21.286080+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造2階建",
@@ -21682,7 +21847,7 @@
     },
     "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22062085/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:48.360329+00:00",
+      "checked_at": "2026-11-30T23:28:12.788661+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
@@ -21693,7 +21858,7 @@
     },
     "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22062227/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:51.455225+00:00",
+      "checked_at": "2026-11-30T23:28:20.863003+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
@@ -21715,7 +21880,7 @@
     },
     "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22064329/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:43.808473+00:00",
+      "checked_at": "2026-11-30T23:28:22.771333+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
@@ -22142,6 +22307,17 @@
       "label": "所有権",
       "status": "freehold"
     },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22269090/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:05.683826+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22269090/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
     "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22272418/": {
       "attempts": 1,
       "checked_at": "2026-11-26T19:42:22.624273+00:00",
@@ -22182,6 +22358,39 @@
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント RC2階建",
       "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22281394/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22301845/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:36.260420+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22301845/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22307573/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:26.395223+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階地下1階建一部RC",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22307573/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22309560/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:01.518046+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造3階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22309560/",
       "http_status": 200,
       "label": "所有権",
       "status": "freehold"
@@ -30955,7 +31164,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21900783/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:47.910917+00:00",
+      "checked_at": "2026-11-30T23:28:08.136867+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
@@ -32396,7 +32605,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22036587/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:36.954928+00:00",
+      "checked_at": "2026-11-30T23:28:36.929866+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
@@ -32473,7 +32682,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22042383/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:33.330062+00:00",
+      "checked_at": "2026-11-30T23:28:48.667847+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
@@ -32561,7 +32770,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22048137/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:31.118685+00:00",
+      "checked_at": "2026-11-30T23:28:32.876801+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
@@ -32649,7 +32858,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22059079/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:49.032609+00:00",
+      "checked_at": "2026-11-30T23:28:12.797722+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
@@ -32770,7 +32979,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22066474/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:32.198556+00:00",
+      "checked_at": "2026-11-30T23:29:07.162577+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント 付",
@@ -34101,7 +34310,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22166409/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:25.240910+00:00",
+      "checked_at": "2026-11-30T23:29:09.345205+00:00",
       "classifier_version": 4,
       "error": "HTTP 404",
       "evidence": null,
@@ -34524,6 +34733,17 @@
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
       "final_url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22225521/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22225735/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:55.316479+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22225735/",
       "http_status": 200,
       "label": "所有権",
       "status": "freehold"
@@ -35201,7 +35421,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22285613/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:23.299099+00:00",
+      "checked_at": "2026-11-30T23:29:06.095429+00:00",
       "classifier_version": 4,
       "error": "HTTP 404",
       "evidence": null,
@@ -35338,6 +35558,116 @@
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
       "final_url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22298386/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22304410/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:05.960477+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22304410/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22304562/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:01.033812+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22304562/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22304636/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:15.130979+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22304636/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22305878/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:04.123618+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22305878/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22306026/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:14.157148+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22306026/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22306735/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:40.389514+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22306735/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22306737/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:22.730013+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22306737/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22307375/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:17.211420+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22307375/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22308302/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:18.813645+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22308302/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22309731/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:37.004918+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント 付",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22309731/",
       "http_status": 200,
       "label": "所有権",
       "status": "freehold"
@@ -48522,7 +48852,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_ota/nc_22049928/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:26.559729+00:00",
+      "checked_at": "2026-11-30T23:28:48.410282+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
@@ -48687,7 +49017,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_ota/nc_22060515/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:44.588406+00:00",
+      "checked_at": "2026-11-30T23:28:35.343756+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
@@ -48698,7 +49028,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_ota/nc_22060960/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:36.250568+00:00",
+      "checked_at": "2026-11-30T23:28:42.823602+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
@@ -48731,7 +49061,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_ota/nc_22062269/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:37.306745+00:00",
+      "checked_at": "2026-11-30T23:28:24.122612+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
@@ -48742,7 +49072,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_ota/nc_22062542/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:53.556134+00:00",
+      "checked_at": "2026-11-30T23:28:41.620413+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント 付",
@@ -50018,7 +50348,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_ota/nc_22170011/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:28.895665+00:00",
+      "checked_at": "2026-11-30T23:28:31.254271+00:00",
       "classifier_version": 4,
       "error": "HTTP 404",
       "evidence": null,
@@ -51457,6 +51787,17 @@
       "label": "所有権",
       "status": "freehold"
     },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22276882/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:00.189035+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22276882/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
     "https://suumo.jp/tochi/tokyo/sc_ota/nc_22278984/": {
       "attempts": 1,
       "checked_at": "2026-11-27T19:32:54.638021+00:00",
@@ -51750,6 +52091,171 @@
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
       "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22298235/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22301353/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:15.605624+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22301353/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22301643/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:15.802972+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント 付",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22301643/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22301715/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:10.227494+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント 付",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22301715/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22302325/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:16.931896+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント 付",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22302325/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22302934/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:18.061156+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22302934/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22303852/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:09.574886+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22303852/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22304002/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:25.614360+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント 付",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22304002/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22304136/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:43.142752+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22304136/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22304417/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:15.232458+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22304417/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22305698/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:27.457302+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22305698/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22305703/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:17.125815+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22305703/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22305746/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:19.979623+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22305746/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22306605/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:59.359857+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22306605/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22306994/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:11.703052+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22306994/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_ota/nc_22309445/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:35.184783+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント 付",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22309445/",
       "http_status": 200,
       "label": "所有権",
       "status": "freehold"
@@ -58180,7 +58686,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22059030/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:51.799824+00:00",
+      "checked_at": "2026-11-30T23:29:11.248005+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント 付",
@@ -58268,7 +58774,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22060239/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:50.434171+00:00",
+      "checked_at": "2026-11-30T23:28:39.459278+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
@@ -58290,7 +58796,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22062658/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:41.640774+00:00",
+      "checked_at": "2026-11-30T23:28:56.472789+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
@@ -58334,7 +58840,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22066388/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:52.300695+00:00",
+      "checked_at": "2026-11-30T23:28:58.389724+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
@@ -58345,7 +58851,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22066457/": {
       "attempts": 1,
-      "checked_at": "2026-10-31T15:48:38.104859+00:00",
+      "checked_at": "2026-11-30T23:28:31.475240+00:00",
       "classifier_version": 4,
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
@@ -59621,7 +60127,7 @@
     },
     "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22272740/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:17.836504+00:00",
+      "checked_at": "2026-11-30T23:28:12.796674+00:00",
       "classifier_version": 4,
       "error": "HTTP 404",
       "evidence": null,
@@ -59780,6 +60286,105 @@
       "error": null,
       "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント 付",
       "final_url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22296021/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22300685/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:08.132348+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22300685/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22302474/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:45.269518+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント 付",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22302474/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22302584/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:28.760220+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22302584/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22305440/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:45.040051+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22305440/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22306807/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:00.364382+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22306807/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22307708/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:17.398936+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22307708/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22309457/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:36.935033+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント 付",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22309457/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22309467/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:39.161969+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22309467/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22309551/": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:38.152960+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント 付",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22309551/",
       "http_status": 200,
       "label": "所有権",
       "status": "freehold"
@@ -61649,6 +62254,17 @@
       "label": "所有権",
       "status": "freehold"
     },
+    "https://www.ad-cast.info/sch/detail.php?div=010&k_number=20261130B": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:29:18.621251+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "地目 宅地 土地権利関連 土地権利：所有権",
+      "final_url": "https://www.ad-cast.info/sch/detail.php?div=010&k_number=20261130B",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
     "https://www.ad-cast.info/sch/detail.php?div=010&k_number=281260820a": {
       "attempts": 1,
       "checked_at": "2026-08-22T11:08:58.365191+00:00",
@@ -61710,6 +62326,17 @@
       "error": null,
       "evidence": "地目 宅地 土地権利関連 土地権利：所有権",
       "final_url": "https://www.ad-cast.info/sch/detail.php?div=015&k_number=h137260220a",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
+    "https://www.ad-cast.info/sch/detail.php?div=015&k_number=s1371130a": {
+      "attempts": 1,
+      "checked_at": "2026-11-30T23:28:28.455223+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "地目 宅地 土地権利関連 土地権利：所有権",
+      "final_url": "https://www.ad-cast.info/sch/detail.php?div=015&k_number=s1371130a",
       "http_status": 200,
       "label": "所有権",
       "status": "freehold"
@@ -63250,7 +63877,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1012870000655/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:17.873294+00:00",
+      "checked_at": "2026-11-30T23:28:08.132062+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -63536,7 +64163,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1130750003217/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:11.987592+00:00",
+      "checked_at": "2026-11-30T23:29:16.262729+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -63547,7 +64174,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1169130024609/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:34.488827+00:00",
+      "checked_at": "2026-11-30T23:29:05.278472+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -63591,7 +64218,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1169130024962/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:32:57.108134+00:00",
+      "checked_at": "2026-11-30T23:28:33.562360+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -63624,7 +64251,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1169130025033/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:16.513028+00:00",
+      "checked_at": "2026-11-30T23:28:53.820214+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -63701,7 +64328,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1169130025301/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:35.583710+00:00",
+      "checked_at": "2026-11-30T23:28:37.459489+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -63723,7 +64350,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1199650000464/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:00.505304+00:00",
+      "checked_at": "2026-11-30T23:28:42.041553+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -63778,11 +64405,22 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1200350005743/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:34.999196+00:00",
+      "checked_at": "2026-11-30T23:29:02.082669+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
       "final_url": "https://www.homes.co.jp/kodate/b-1200350005743/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
+    "https://www.homes.co.jp/inquire/bukken/kodate/b-1200350005787/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:29:06.659528+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-1200350005787/",
       "http_status": 202,
       "label": null,
       "status": "unknown"
@@ -64394,7 +65032,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1244810012277/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:10.608340+00:00",
+      "checked_at": "2026-11-30T23:29:00.172006+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -64405,7 +65043,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1244810012278/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:06.204620+00:00",
+      "checked_at": "2026-11-30T23:28:22.454693+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -64438,11 +65076,22 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1244810012332/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:32:52.696392+00:00",
+      "checked_at": "2026-11-30T23:28:11.611094+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
       "final_url": "https://www.homes.co.jp/kodate/b-1244810012332/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
+    "https://www.homes.co.jp/inquire/bukken/kodate/b-1244810012380/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:28:44.082843+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-1244810012380/",
       "http_status": 202,
       "label": null,
       "status": "unknown"
@@ -64460,7 +65109,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1259230000979/": {
       "attempts": 3,
-      "checked_at": "2026-11-26T19:46:56.324904+00:00",
+      "checked_at": "2026-11-30T23:28:26.668613+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -64493,7 +65142,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1278120012903/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:29.946190+00:00",
+      "checked_at": "2026-11-30T23:28:38.273771+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -65175,7 +65824,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1357690019414/": {
       "attempts": 3,
-      "checked_at": "2026-11-26T19:41:08.994517+00:00",
+      "checked_at": "2026-11-30T23:28:08.137556+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -65296,7 +65945,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1357690021258/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:19.830363+00:00",
+      "checked_at": "2026-11-30T23:28:49.466868+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -65494,7 +66143,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1358090022903/": {
       "attempts": 3,
-      "checked_at": "2026-11-16T20:32:26.831867+00:00",
+      "checked_at": "2026-11-30T23:28:10.504302+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -65538,7 +66187,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1358090023477/": {
       "attempts": 3,
-      "checked_at": "2026-11-10T17:59:00.480485+00:00",
+      "checked_at": "2026-11-30T23:28:42.857440+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -65571,7 +66220,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1358090023671/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:48.453845+00:00",
+      "checked_at": "2026-11-30T23:28:23.184764+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -65593,7 +66242,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1360000001757/": {
       "attempts": 3,
-      "checked_at": "2026-11-22T17:55:00.867181+00:00",
+      "checked_at": "2026-11-30T23:29:01.318451+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -65637,7 +66286,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1362120000452/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:14.016354+00:00",
+      "checked_at": "2026-11-30T23:28:15.143543+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -66242,7 +66891,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1419970002121/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:50.464929+00:00",
+      "checked_at": "2026-11-30T23:28:34.873797+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -66374,7 +67023,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1421770018709/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:37.517032+00:00",
+      "checked_at": "2026-11-30T23:29:02.461241+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -66407,7 +67056,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1421770030110/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:29.989049+00:00",
+      "checked_at": "2026-11-30T23:28:56.729361+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -66418,7 +67067,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1421770030661/": {
       "attempts": 3,
-      "checked_at": "2026-11-26T19:42:09.474466+00:00",
+      "checked_at": "2026-11-30T23:28:47.303169+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -66429,7 +67078,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1421770031870/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:30.895062+00:00",
+      "checked_at": "2026-11-30T23:29:15.674593+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -66902,7 +67551,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1463790002799/": {
       "attempts": 3,
-      "checked_at": "2026-11-15T17:14:41.926598+00:00",
+      "checked_at": "2026-11-30T23:29:12.199745+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -66933,9 +67582,20 @@
       "label": "所有権",
       "status": "freehold"
     },
+    "https://www.homes.co.jp/inquire/bukken/kodate/b-1463790002996/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:28:29.949721+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-1463790002996/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1463790003020/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:20.646854+00:00",
+      "checked_at": "2026-11-30T23:28:38.236287+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -66954,6 +67614,28 @@
       "http_status": 200,
       "label": "所有権",
       "status": "freehold"
+    },
+    "https://www.homes.co.jp/inquire/bukken/kodate/b-1463790003149/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:28:55.199360+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-1463790003149/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
+    "https://www.homes.co.jp/inquire/bukken/kodate/b-1463790003176/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:29:12.816594+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-1463790003176/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1464970000446/": {
       "attempts": 3,
@@ -68156,7 +68838,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1557410000269/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:23.280213+00:00",
+      "checked_at": "2026-11-30T23:28:19.843800+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -68211,7 +68893,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1562580000018/": {
       "attempts": 3,
-      "checked_at": "2026-11-26T19:45:41.637302+00:00",
+      "checked_at": "2026-11-30T23:28:36.099486+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -68541,7 +69223,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-35006210000075/": {
       "attempts": 3,
-      "checked_at": "2026-11-22T17:54:43.263773+00:00",
+      "checked_at": "2026-11-30T23:29:00.396886+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -68552,7 +69234,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-35006240000123/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:23.318762+00:00",
+      "checked_at": "2026-11-30T23:28:31.675595+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -68814,6 +69496,17 @@
       "label": null,
       "status": "unknown"
     },
+    "https://www.homes.co.jp/inquire/bukken/kodate/b-35007280000160/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:28:26.881043+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-35007280000160/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-35007280000167/": {
       "attempts": 3,
       "checked_at": "2026-11-29T18:47:15.147088+00:00",
@@ -68915,7 +69608,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-35007300000256/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:01.680420+00:00",
+      "checked_at": "2026-11-30T23:28:28.975472+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -69014,7 +69707,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-35011180000035/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:15.959042+00:00",
+      "checked_at": "2026-11-30T23:28:48.830115+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -69309,6 +70002,17 @@
       "label": null,
       "status": "unknown"
     },
+    "https://www.homes.co.jp/inquire/bukken/kodate/b-35012270000073/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:28:32.441584+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-35012270000073/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-35012280000002/": {
       "attempts": 3,
       "checked_at": "2026-11-29T18:47:34.784039+00:00",
@@ -69355,7 +70059,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-35012280000059/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:39.738343+00:00",
+      "checked_at": "2026-11-30T23:29:11.228098+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -69806,7 +70510,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-76710015711/": {
       "attempts": 3,
-      "checked_at": "2026-11-23T22:11:47.244629+00:00",
+      "checked_at": "2026-11-30T23:28:46.622183+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -69822,6 +70526,17 @@
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
       "final_url": "https://www.homes.co.jp/kodate/b-76710015718/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
+    "https://www.homes.co.jp/inquire/bukken/kodate/b-76710015741/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:28:55.776361+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-76710015741/",
       "http_status": 202,
       "label": null,
       "status": "unknown"
@@ -70378,7 +71093,7 @@
     },
     "https://www.homes.co.jp/inquire/visit/input/kodate/b-1244810012278/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:03.695138+00:00",
+      "checked_at": "2026-11-30T23:28:53.412984+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -70411,7 +71126,7 @@
     },
     "https://www.homes.co.jp/inquire/visit/input/kodate/b-1244810012332/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:06.158518+00:00",
+      "checked_at": "2026-11-30T23:28:40.452167+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -70420,9 +71135,20 @@
       "label": null,
       "status": "unknown"
     },
+    "https://www.homes.co.jp/inquire/visit/input/kodate/b-1244810012380/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:28:16.275697+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-1244810012380/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
     "https://www.homes.co.jp/inquire/visit/input/kodate/b-1278120012903/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:32.803497+00:00",
+      "checked_at": "2026-11-30T23:29:06.642397+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -70444,7 +71170,7 @@
     },
     "https://www.homes.co.jp/inquire/visit/input/kodate/b-1357690019414/": {
       "attempts": 3,
-      "checked_at": "2026-11-26T19:43:24.083772+00:00",
+      "checked_at": "2026-11-30T23:28:59.545457+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -70510,7 +71236,7 @@
     },
     "https://www.homes.co.jp/inquire/visit/input/kodate/b-1357690021258/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:10.728959+00:00",
+      "checked_at": "2026-11-30T23:28:49.236318+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -70664,7 +71390,7 @@
     },
     "https://www.homes.co.jp/inquire/visit/input/kodate/b-1400020010132/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:00.341288+00:00",
+      "checked_at": "2026-11-30T23:29:04.981510+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -71135,9 +71861,20 @@
       "label": null,
       "status": "unknown"
     },
+    "https://www.homes.co.jp/inquire/visit/input/kodate/b-1463790002996/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:29:01.495384+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-1463790002996/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
     "https://www.homes.co.jp/inquire/visit/input/kodate/b-1463790003020/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:20.165134+00:00",
+      "checked_at": "2026-11-30T23:28:51.885593+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -71764,7 +72501,7 @@
     },
     "https://www.homes.co.jp/inquire/visit/input/kodate/b-1557410000269/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:27.901119+00:00",
+      "checked_at": "2026-11-30T23:28:38.118268+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -71918,7 +72655,7 @@
     },
     "https://www.homes.co.jp/inquire/visit/input/kodate/b-35006240000123/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:30.908948+00:00",
+      "checked_at": "2026-11-30T23:29:15.173061+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -72204,7 +72941,7 @@
     },
     "https://www.homes.co.jp/inquire/visit/input/kodate/b-76710015711/": {
       "attempts": 3,
-      "checked_at": "2026-11-23T22:07:44.286312+00:00",
+      "checked_at": "2026-11-30T23:28:16.612044+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -72292,7 +73029,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1004590048760/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:43.929771+00:00",
+      "checked_at": "2026-11-30T23:28:19.799735+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -73018,7 +73755,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1169130025301/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:15.197467+00:00",
+      "checked_at": "2026-11-30T23:28:51.200842+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -73040,7 +73777,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1199650000464/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:06.150582+00:00",
+      "checked_at": "2026-11-30T23:28:08.135384+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -73117,11 +73854,22 @@
     },
     "https://www.homes.co.jp/kodate/b-1200350005743/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:17.923224+00:00",
+      "checked_at": "2026-11-30T23:28:21.824610+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
       "final_url": "https://www.homes.co.jp/kodate/b-1200350005743/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
+    "https://www.homes.co.jp/kodate/b-1200350005787/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:28:29.793433+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-1200350005787/",
       "http_status": 202,
       "label": null,
       "status": "unknown"
@@ -73194,7 +73942,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1216190001304/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:30.688005+00:00",
+      "checked_at": "2026-11-30T23:28:55.354977+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -73854,7 +74602,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1244810012277/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:32:54.642313+00:00",
+      "checked_at": "2026-11-30T23:28:49.723309+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -73898,11 +74646,22 @@
     },
     "https://www.homes.co.jp/kodate/b-1244810012332/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:31.981470+00:00",
+      "checked_at": "2026-11-30T23:28:40.689923+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
       "final_url": "https://www.homes.co.jp/kodate/b-1244810012332/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
+    "https://www.homes.co.jp/kodate/b-1244810012380/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:29:10.241955+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-1244810012380/",
       "http_status": 202,
       "label": null,
       "status": "unknown"
@@ -73986,7 +74745,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1278120012903/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:19.831425+00:00",
+      "checked_at": "2026-11-30T23:29:09.854595+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -74195,7 +74954,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1287250000365/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:08.223913+00:00",
+      "checked_at": "2026-11-30T23:28:10.527620+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -75141,7 +75900,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1358090023602/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:25.562793+00:00",
+      "checked_at": "2026-11-30T23:28:39.487313+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -75152,7 +75911,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1358090023671/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:46.520884+00:00",
+      "checked_at": "2026-11-30T23:28:30.544230+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -75174,7 +75933,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1360000001757/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:41.020233+00:00",
+      "checked_at": "2026-11-30T23:28:12.787456+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -75218,7 +75977,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1362120000452/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:40.168981+00:00",
+      "checked_at": "2026-11-30T23:28:27.840500+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -76054,7 +76813,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1420500000642/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:32:54.642506+00:00",
+      "checked_at": "2026-11-30T23:28:24.161886+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -76131,7 +76890,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1421770031870/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:18.914458+00:00",
+      "checked_at": "2026-11-30T23:28:17.413870+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -76538,7 +77297,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1446310000261/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:35.212634+00:00",
+      "checked_at": "2026-11-30T23:28:25.321394+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -76680,15 +77439,15 @@
       "status": "unknown"
     },
     "https://www.homes.co.jp/kodate/b-1463790002799/": {
-      "attempts": 2,
-      "checked_at": "2026-10-25T14:29:29.196331+00:00",
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:28:34.516840+00:00",
       "classifier_version": 4,
-      "error": null,
-      "evidence": "土地権利 所有権",
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
       "final_url": "https://www.homes.co.jp/kodate/b-1463790002799/",
-      "http_status": 200,
-      "label": "所有権",
-      "status": "freehold"
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
     },
     "https://www.homes.co.jp/kodate/b-1463790002915/": {
       "attempts": 3,
@@ -76712,6 +77471,17 @@
       "label": "所有権",
       "status": "freehold"
     },
+    "https://www.homes.co.jp/kodate/b-1463790002996/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:29:04.757653+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-1463790002996/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
     "https://www.homes.co.jp/kodate/b-1463790003020/": {
       "attempts": 3,
       "checked_at": "2026-11-29T18:50:43.202601+00:00",
@@ -76730,6 +77500,28 @@
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
       "final_url": "https://www.homes.co.jp/kodate/b-1463790003046/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
+    "https://www.homes.co.jp/kodate/b-1463790003149/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:28:46.066232+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-1463790003149/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
+    "https://www.homes.co.jp/kodate/b-1463790003176/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:28:08.131530+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-1463790003176/",
       "http_status": 202,
       "label": null,
       "status": "unknown"
@@ -76868,7 +77660,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1469340002041/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:40.210911+00:00",
+      "checked_at": "2026-11-30T23:28:43.822791+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -76879,7 +77671,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1469340002049/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:42.453005+00:00",
+      "checked_at": "2026-11-30T23:28:24.391282+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -76901,7 +77693,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1476120000341/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:14.151573+00:00",
+      "checked_at": "2026-11-30T23:28:22.029956+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -77154,7 +77946,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1491230002313/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:21.036749+00:00",
+      "checked_at": "2026-11-30T23:28:17.411436+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -77198,7 +77990,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1491230002332/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:10.673065+00:00",
+      "checked_at": "2026-11-30T23:29:10.647873+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -77253,7 +78045,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1491230002398/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:15.250689+00:00",
+      "checked_at": "2026-11-30T23:28:12.790751+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -77275,7 +78067,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1491230002460/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:01.633344+00:00",
+      "checked_at": "2026-11-30T23:28:15.364810+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -77836,7 +78628,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1545870000143/": {
       "attempts": 3,
-      "checked_at": "2026-11-17T19:19:26.455948+00:00",
+      "checked_at": "2026-11-30T23:28:56.459860+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -78034,7 +78826,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1557410000226/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:32:59.167323+00:00",
+      "checked_at": "2026-11-30T23:28:18.120344+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -78056,7 +78848,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1557410000269/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:22.122366+00:00",
+      "checked_at": "2026-11-30T23:28:46.179391+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -78890,6 +79682,17 @@
       "label": null,
       "status": "unknown"
     },
+    "https://www.homes.co.jp/kodate/b-35007280000160/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:29:16.762051+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-35007280000160/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
     "https://www.homes.co.jp/kodate/b-35007280000167/": {
       "attempts": 1,
       "checked_at": "2026-11-05T18:09:09.478763+00:00",
@@ -79035,7 +79838,7 @@
     },
     "https://www.homes.co.jp/kodate/b-35007300000256/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:31.260967+00:00",
+      "checked_at": "2026-11-30T23:28:42.710447+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -79156,7 +79959,7 @@
     },
     "https://www.homes.co.jp/kodate/b-35011180000035/": {
       "attempts": 3,
-      "checked_at": "2026-11-28T18:18:35.228937+00:00",
+      "checked_at": "2026-11-30T23:28:50.751867+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -79211,7 +80014,7 @@
     },
     "https://www.homes.co.jp/kodate/b-35011330000038/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:30.090285+00:00",
+      "checked_at": "2026-11-30T23:28:59.818526+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -79451,6 +80254,17 @@
       "label": null,
       "status": "unknown"
     },
+    "https://www.homes.co.jp/kodate/b-35012270000073/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:28:44.668091+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-35012270000073/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
     "https://www.homes.co.jp/kodate/b-35012280000002/": {
       "attempts": 3,
       "checked_at": "2026-11-29T18:50:34.136578+00:00",
@@ -79497,7 +80311,7 @@
     },
     "https://www.homes.co.jp/kodate/b-35012280000059/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:42.057080+00:00",
+      "checked_at": "2026-11-30T23:29:07.114546+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -79948,7 +80762,7 @@
     },
     "https://www.homes.co.jp/kodate/b-60000330231803/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:14.953421+00:00",
+      "checked_at": "2026-11-30T23:28:08.133802+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -79959,7 +80773,7 @@
     },
     "https://www.homes.co.jp/kodate/b-60000330231804/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:44.733761+00:00",
+      "checked_at": "2026-11-30T23:28:27.090616+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -80047,7 +80861,7 @@
     },
     "https://www.homes.co.jp/kodate/b-76710015711/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:50.070727+00:00",
+      "checked_at": "2026-11-30T23:29:11.694948+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -80066,6 +80880,17 @@
       "http_status": 200,
       "label": "所有権",
       "status": "freehold"
+    },
+    "https://www.homes.co.jp/kodate/b-76710015741/": {
+      "attempts": 3,
+      "checked_at": "2026-11-30T23:28:50.715780+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-76710015741/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
     },
     "https://www.homes.co.jp/kodate/b-80090001120/": {
       "attempts": 3,
@@ -80167,5 +80992,5 @@
       "status": "unknown"
     }
   },
-  "updated_at": "2026-11-29T18:52:42.939956+00:00"
+  "updated_at": "2026-11-30T23:29:22.962738+00:00"
 }
