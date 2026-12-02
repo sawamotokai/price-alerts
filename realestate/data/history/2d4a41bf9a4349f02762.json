@@ -1,6 +1,6 @@
 {
   "id": "2d4a41bf9a4349f02762",
-  "property_id": "456a7adff14cce0cf8bd",
+  "property_id": "1df481ffcf926c3cff41",
   "series": {
     "SUUMO": [
       {
@@ -46,8 +46,12 @@
       {
         "date": "2026-12-01",
         "price_man": 45800.0
+      },
+      {
+        "date": "2026-12-02",
+        "price_man": 45800.0
       }
     ]
   },
-  "updated_at": "2026-11-30T23:30:08+00:00"
+  "updated_at": "2026-12-02T08:11:06+00:00"
 }
