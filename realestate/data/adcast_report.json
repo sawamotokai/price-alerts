@@ -1,13 +1,13 @@
 {
   "coverage": true,
-  "listing_ended_candidate_count": 0,
-  "new_count": 4,
-  "observed_at": "2026-12-03T12:38:23+00:00",
-  "price_changed_count": 2,
+  "listing_ended_candidate_count": 2,
+  "new_count": 2,
+  "observed_at": "2026-12-04T19:06:00+00:00",
+  "price_changed_count": 0,
   "record_count": 154,
   "supplemental": {
     "added_count": 0,
-    "observed_at": "2026-12-03T12:39:04+00:00",
+    "observed_at": "2026-12-04T19:06:43+00:00",
     "record_count": 154,
     "sanno1_urls": [],
     "success": true,
@@ -16,31 +16,31 @@
       "品川区": {
         "errors": [],
         "page_cap_reached": false,
-        "pages_expected": 6,
+        "pages_expected": 5,
         "pages_fetched": [
           1,
           2,
           3,
           4,
-          5,
-          6
+          5
         ],
-        "parsed_count": 51,
+        "parsed_count": 49,
         "success": true
       },
       "大田区": {
         "errors": [],
         "page_cap_reached": false,
-        "pages_expected": 6,
+        "pages_expected": 7,
         "pages_fetched": [
           1,
           2,
           3,
           4,
           5,
-          6
+          6,
+          7
         ],
-        "parsed_count": 60,
+        "parsed_count": 62,
         "success": true
       },
       "目黒区": {
@@ -62,34 +62,34 @@
   "wards": {
     "品川区": {
       "errors": [],
-      "expected_count": 51,
+      "expected_count": 49,
       "page_cap_reached": false,
-      "pages_expected": 6,
+      "pages_expected": 5,
       "pages_fetched": [
         1,
         2,
         3,
         4,
-        5,
-        6
+        5
       ],
-      "parsed_count": 51,
+      "parsed_count": 49,
       "success": true
     },
     "大田区": {
       "errors": [],
-      "expected_count": 60,
+      "expected_count": 62,
       "page_cap_reached": false,
-      "pages_expected": 6,
+      "pages_expected": 7,
       "pages_fetched": [
         1,
         2,
         3,
         4,
         5,
-        6
+        6,
+        7
       ],
-      "parsed_count": 60,
+      "parsed_count": 62,
       "success": true
     },
     "目黒区": {

@@ -1,6 +1,6 @@
 {
   "count": 14,
-  "generated_at": "2026-12-03T12:41:23.501171+00:00",
+  "generated_at": "2026-12-04T19:13:36.074210+00:00",
   "items": [
     {
       "access": null,
@@ -48,7 +48,7 @@
         "max_unconfirmed_change_pct": 0.35,
         "min_regime_observations": 2,
         "raw_point_count": 2,
-        "validated_at": "2026-12-02T08:11:11+00:00",
+        "validated_at": "2026-12-03T12:43:06+00:00",
         "validated_point_count": 2
       },
       "price_text": "5980万円",
@@ -63,18 +63,43 @@
     },
     {
       "access": null,
-      "active": true,
+      "active": false,
       "address": "東京都大田区田園調布5",
       "broker": null,
       "building_area_sqm": null,
       "built_year_month": null,
-      "ended_at": null,
+      "ended_at": "2026-12-03T12:38:23+00:00",
       "first_seen": "2026-12-03T21:34:35.522536+09:00",
       "land_area_sqm": null,
+      "land_right_status": "unknown",
       "last_seen": "2026-12-03T21:34:35.522536+09:00",
       "layout": null,
       "listing_id": "4e1205577d40a1af350b",
       "missing_runs": 0,
+      "price_change_status": "insufficient-history",
+      "price_change_yen": 0,
+      "price_change_yen_validated": 0,
+      "price_history": [
+        [
+          "2026-12-03",
+          149800000
+        ]
+      ],
+      "price_history_anomaly_count": 0,
+      "price_history_validated": [
+        [
+          "2026-12-03",
+          149800000
+        ]
+      ],
+      "price_history_validation": {
+        "anomaly_count": 0,
+        "max_unconfirmed_change_pct": 0.35,
+        "min_regime_observations": 2,
+        "raw_point_count": 1,
+        "validated_at": "2026-12-03T12:43:06+00:00",
+        "validated_point_count": 1
+      },
       "price_text": "1億4980万円",
       "price_yen": 149800000,
       "property_id": "listing:4e1205577d40a1af350b",
@@ -120,7 +145,7 @@
         "max_unconfirmed_change_pct": 0.35,
         "min_regime_observations": 2,
         "raw_point_count": 1,
-        "validated_at": "2026-12-02T08:11:11+00:00",
+        "validated_at": "2026-12-03T12:43:06+00:00",
         "validated_point_count": 1
       },
       "price_text": "5700万円",
@@ -168,7 +193,7 @@
         "max_unconfirmed_change_pct": 0.35,
         "min_regime_observations": 2,
         "raw_point_count": 1,
-        "validated_at": "2026-12-02T08:11:11+00:00",
+        "validated_at": "2026-12-03T12:43:06+00:00",
         "validated_point_count": 1
       },
       "price_text": "2億2800万円",
@@ -216,7 +241,7 @@
         "max_unconfirmed_change_pct": 0.35,
         "min_regime_observations": 2,
         "raw_point_count": 1,
-        "validated_at": "2026-12-02T08:11:11+00:00",
+        "validated_at": "2026-12-03T12:43:06+00:00",
         "validated_point_count": 1
       },
       "price_text": "9880万円",
@@ -264,7 +289,7 @@
         "max_unconfirmed_change_pct": 0.35,
         "min_regime_observations": 2,
         "raw_point_count": 1,
-        "validated_at": "2026-12-02T08:11:11+00:00",
+        "validated_at": "2026-12-03T12:43:06+00:00",
         "validated_point_count": 1
       },
       "price_text": "4098万円",
@@ -312,7 +337,7 @@
         "max_unconfirmed_change_pct": 0.35,
         "min_regime_observations": 2,
         "raw_point_count": 1,
-        "validated_at": "2026-12-02T08:11:11+00:00",
+        "validated_at": "2026-12-03T12:43:06+00:00",
         "validated_point_count": 1
       },
       "price_text": "9880万円",
@@ -366,7 +391,7 @@
         "max_unconfirmed_change_pct": 0.35,
         "min_regime_observations": 2,
         "raw_point_count": 2,
-        "validated_at": "2026-12-02T08:11:11+00:00",
+        "validated_at": "2026-12-03T12:43:06+00:00",
         "validated_point_count": 1
       },
       "price_text": "28500万円",
@@ -425,7 +450,7 @@
         "max_unconfirmed_change_pct": 0.35,
         "min_regime_observations": 2,
         "raw_point_count": 2,
-        "validated_at": "2026-12-02T08:11:11+00:00",
+        "validated_at": "2026-12-03T12:43:06+00:00",
         "validated_point_count": 2
       },
       "price_text": "11500万円",
@@ -474,7 +499,7 @@
         "max_unconfirmed_change_pct": 0.35,
         "min_regime_observations": 2,
         "raw_point_count": 1,
-        "validated_at": "2026-12-02T08:11:11+00:00",
+        "validated_at": "2026-12-03T12:43:07+00:00",
         "validated_point_count": 1
       },
       "price_text": "2600万円",
@@ -522,7 +547,7 @@
         "max_unconfirmed_change_pct": 0.35,
         "min_regime_observations": 2,
         "raw_point_count": 1,
-        "validated_at": "2026-12-02T08:11:11+00:00",
+        "validated_at": "2026-12-03T12:43:07+00:00",
         "validated_point_count": 1
       },
       "price_text": "1億5454万円",
@@ -570,7 +595,7 @@
         "max_unconfirmed_change_pct": 0.35,
         "min_regime_observations": 2,
         "raw_point_count": 1,
-        "validated_at": "2026-12-02T08:11:11+00:00",
+        "validated_at": "2026-12-03T12:43:07+00:00",
         "validated_point_count": 1
       },
       "price_text": "9880万円",
@@ -628,7 +653,7 @@
         "max_unconfirmed_change_pct": 0.35,
         "min_regime_observations": 2,
         "raw_point_count": 2,
-        "validated_at": "2026-12-02T08:11:11+00:00",
+        "validated_at": "2026-12-03T12:43:07+00:00",
         "validated_point_count": 2
       },
       "price_text": "3670万円",
@@ -683,7 +708,7 @@
         "max_unconfirmed_change_pct": 0.35,
         "min_regime_observations": 2,
         "raw_point_count": 2,
-        "validated_at": "2026-12-02T08:11:11+00:00",
+        "validated_at": "2026-12-03T12:43:07+00:00",
         "validated_point_count": 1
       },
       "price_text": "8800万円",
