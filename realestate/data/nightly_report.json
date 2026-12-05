@@ -5,23 +5,23 @@
   "coverage": {
     "ADCAST": true,
     "HOME'S": true,
-    "SUUMO": true,
+    "SUUMO": false,
     "fudousan.or.jp": false
   },
   "fudousan_japan_coverage": false,
-  "listing_ended_candidate_count": 2,
-  "new_count": 2,
-  "observed_at": "2026-12-04T19:06:00+00:00",
+  "listing_ended_candidate_count": 1,
+  "new_count": 49,
+  "observed_at": "2026-12-05T18:46:39+00:00",
   "out_of_scope_excluded_count": 14,
-  "price_changed_count": 41,
-  "price_count": 1698,
-  "price_coverage_pct": 92.08,
-  "price_history_quarantined_point_count": 368,
-  "price_history_quarantined_record_count": 84,
-  "record_count": 1844,
+  "price_changed_count": 462,
+  "price_count": 1693,
+  "price_coverage_pct": 92.06,
+  "price_history_quarantined_point_count": 567,
+  "price_history_quarantined_record_count": 107,
+  "record_count": 1839,
   "source_counts": {
     "ADCAST": 150,
-    "HOME'S": 52,
+    "HOME'S": 47,
     "SUUMO": 1642,
     "fudousan.or.jp": 0
   },
@@ -32,9 +32,9 @@
       "目黒区": 43
     },
     "HOME'S": {
-      "品川区": 23,
+      "品川区": 21,
       "大田区": 0,
-      "目黒区": 29
+      "目黒区": 26
     },
     "SUUMO": {
       "品川区": 318,
@@ -47,11 +47,11 @@
       "目黒区": 0
     }
   },
-  "unknown_right_excluded_count": 754,
-  "verified_freehold_count": 5808,
+  "unknown_right_excluded_count": 760,
+  "verified_freehold_count": 5802,
   "ward_counts": {
-    "品川区": 386,
+    "品川区": 384,
     "大田区": 815,
-    "目黒区": 643
+    "目黒区": 640
   }
 }

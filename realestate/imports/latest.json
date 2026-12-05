@@ -2,7 +2,7 @@
   "coverage": {
     "ADCAST": true,
     "HOME'S": true,
-    "SUUMO": true,
+    "SUUMO": false,
     "fudousan.or.jp": false
   },
   "items": [
@@ -412,7 +412,7 @@
       "built": null,
       "land_right": "所有権",
       "land_right_status": "freehold",
-      "land_sqm": 122.78,
+      "land_sqm": 122.79,
       "layout": null,
       "price_man": 14480.0,
       "property_type": "land",
@@ -738,12 +738,12 @@
       "property_type": null,
       "source": "HOME'S",
       "station": null,
-      "title": "中古一戸建て 品川区北品川2丁目 中古戸建",
+      "title": "資料請求",
       "url": "https://www.homes.co.jp/kodate/b-1208980000668/",
       "ward": "品川区"
     },
     {
-      "address": "JR山手線 恵比寿駅 徒歩7分 東京都品川区上大崎2丁目2-28 建築年 (築年数) 1976年06月(築51年) 現況 空家 主要採光面 - 掲載画像9枚 6日前 価格更新 閲覧済",
+      "address": "JR山手線 恵比寿駅 徒歩7分 東京都品川区上大崎2丁目2-28 建築年 (築年数) 1976年06月(築51年) 現況 空家 主要採光面 - 掲載画像9枚 7日前 価格更新 閲覧済",
       "building_sqm": 57.6,
       "built": "1976-06",
       "land_right": "所有権",
@@ -804,22 +804,6 @@
       "station": null,
       "title": "中古一戸建て 大井7丁目 戸建",
       "url": "https://www.homes.co.jp/kodate/b-37260190000027/",
-      "ward": "品川区"
-    },
-    {
-      "address": "都営浅草線 戸越駅 徒歩9分 東京都品川区豊町1丁目 建築年 (築年数) 1993年10月(築34年) 現況 空家 主要採光面 東 掲載画像30枚",
-      "building_sqm": 89.76,
-      "built": "1993-10",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": 53.56,
-      "layout": "3DK",
-      "price_man": 8680.0,
-      "property_type": null,
-      "source": "HOME'S",
-      "station": null,
-      "title": "中古一戸建て 品川区豊町1丁目 戸建て",
-      "url": "https://www.homes.co.jp/kodate/b-1544140001045/",
       "ward": "品川区"
     },
     {
@@ -887,22 +871,6 @@
       "ward": "品川区"
     },
     {
-      "address": "東急池上線 荏原中延駅 徒歩2分 東京都品川区東中延1丁目 建築年 (築年数) 2014年11月(築13年) 現況 居住中 主要採光面 - 掲載画像25枚",
-      "building_sqm": 111.86,
-      "built": "2014-11",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": 80.6,
-      "layout": "3LDK",
-      "price_man": 11980.0,
-      "property_type": null,
-      "source": "HOME'S",
-      "station": null,
-      "title": "中古一戸建て 品川区東中延一丁目 戸建",
-      "url": "https://www.homes.co.jp/kodate/b-35007280000167/",
-      "ward": "品川区"
-    },
-    {
       "address": "東急目黒線 西小山駅 徒歩8分 東京都品川区荏原6丁目2-3 建築年 (築年数) 2003年01月(築24年) 現況 空家 主要採光面 南西 掲載画像30枚",
       "building_sqm": 116.82,
       "built": "2003-01",
@@ -935,19 +903,35 @@
       "ward": "品川区"
     },
     {
-      "address": "東急目黒線 武蔵小山駅 徒歩5分 東京都品川区小山4丁目8 建築年 (築年数) 2025年06月(築2年) 現況 空家 主要採光面 - 掲載画像30枚",
-      "building_sqm": 93.05,
-      "built": "2025-06",
+      "address": "東京都品川区小山4丁目8",
+      "building_sqm": null,
+      "built": null,
       "land_right": "所有権",
       "land_right_status": "freehold",
-      "land_sqm": 46.76,
-      "layout": "2SLDK",
+      "land_sqm": null,
+      "layout": null,
       "price_man": 12900.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": "東急目黒線 武蔵小山駅 徒歩5分 土地面積/間取り 46.76m2 2SLDK",
+      "title": "資料請求",
+      "url": "https://www.homes.co.jp/kodate/b-1463790003046/",
+      "ward": "品川区"
+    },
+    {
+      "address": "都営浅草線 戸越駅 徒歩6分 東京都品川区戸越1丁目 建築年 (築年数) 2020年04月(築7年) 現況 空家 主要採光面 - 掲載画像30枚 1日前 価格更新 閲覧済",
+      "building_sqm": 96.45,
+      "built": "2020-04",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 58.94,
+      "layout": "1LDK",
+      "price_man": 12980.0,
       "property_type": null,
       "source": "HOME'S",
       "station": null,
       "title": "資料請求",
-      "url": "https://www.homes.co.jp/kodate/b-1463790003046/",
+      "url": "https://www.homes.co.jp/kodate/b-35007100000204/",
       "ward": "品川区"
     },
     {
@@ -967,23 +951,7 @@
       "ward": "品川区"
     },
     {
-      "address": "都営浅草線 戸越駅 徒歩6分 東京都品川区戸越1丁目 建築年 (築年数) 2020年04月(築7年) 現況 空家 主要採光面 - 掲載画像30枚",
-      "building_sqm": 96.45,
-      "built": "2020-04",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": 58.94,
-      "layout": "1LDK",
-      "price_man": 13980.0,
-      "property_type": null,
-      "source": "HOME'S",
-      "station": null,
-      "title": "資料請求",
-      "url": "https://www.homes.co.jp/kodate/b-35007100000204/",
-      "ward": "品川区"
-    },
-    {
-      "address": "都営浅草線 西馬込駅 徒歩5分 東京都品川区西大井5丁目25-18 建築年 (築年数) 2005年04月(築22年) 現況 居住中 主要採光面 - 掲載画像17枚 1日前 価格更新 閲覧済",
+      "address": "都営浅草線 西馬込駅 徒歩5分 東京都品川区西大井5丁目25-18 建築年 (築年数) 2005年04月(築22年) 現況 居住中 主要採光面 - 掲載画像17枚 2日前 価格更新 閲覧済",
       "building_sqm": 234.54,
       "built": "2005-04",
       "land_right": "所有権",
@@ -999,18 +967,18 @@
       "ward": "品川区"
     },
     {
-      "address": "都営浅草線 戸越駅 徒歩2分 東京都品川区戸越3丁目 建築年 (築年数) 2000年11月(築27年) 現況 居住中 主要採光面 - 掲載画像16枚 2日前 価格更新 閲覧済",
-      "building_sqm": 114.48,
-      "built": "2000-11",
+      "address": "東京都品川区戸越3丁目",
+      "building_sqm": null,
+      "built": null,
       "land_right": "所有権",
       "land_right_status": "freehold",
-      "land_sqm": 108.57,
-      "layout": "4DK",
+      "land_sqm": null,
+      "layout": null,
       "price_man": 15000.0,
       "property_type": null,
       "source": "HOME'S",
-      "station": null,
-      "title": "中古一戸建て 戸越3丁目一戸建て",
+      "station": "都営浅草線 戸越駅 徒歩2分 土地面積/間取り 108.57m2 4DK",
+      "title": "戸越3丁目一戸建て",
       "url": "https://www.homes.co.jp/kodate/b-1505100000031/",
       "ward": "品川区"
     },
@@ -19639,6 +19607,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区祐天寺２丁目",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 90.0,
+      "layout": null,
+      "price_man": 24480.0,
+      "property_type": "land",
+      "source": "ADCAST",
+      "station": "祐天寺駅 徒歩2分",
+      "title": "詳細を見る 詳細",
+      "url": "https://www.ad-cast.info/sch/detail.php?div=001&k_number=AMA16101802",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区中目黒５丁目",
       "building_sqm": null,
       "built": null,
@@ -19652,22 +19636,6 @@
       "station": "祐天寺駅 徒歩11分",
       "title": "詳細を見る 詳細",
       "url": "https://www.ad-cast.info/sch/detail.php?div=001&k_number=136260909a",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区祐天寺２丁目",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": 90.0,
-      "layout": null,
-      "price_man": 26000.0,
-      "property_type": "land",
-      "source": "ADCAST",
-      "station": "祐天寺駅 徒歩2分",
-      "title": "詳細を見る 詳細",
-      "url": "https://www.ad-cast.info/sch/detail.php?div=001&k_number=AMA16101802",
       "ward": "目黒区"
     },
     {
@@ -19758,7 +19726,7 @@
       "land_right_status": "freehold",
       "land_sqm": 117.71,
       "layout": null,
-      "price_man": 35000.0,
+      "price_man": 33800.0,
       "property_type": "land",
       "source": "ADCAST",
       "station": "祐天寺駅 徒歩2分",
@@ -19870,7 +19838,7 @@
       "land_right_status": "freehold",
       "land_sqm": 207.71,
       "layout": null,
-      "price_man": 61000.0,
+      "price_man": 58280.0,
       "property_type": "land",
       "source": "ADCAST",
       "station": "祐天寺駅 徒歩2分",
@@ -19911,34 +19879,18 @@
       "ward": "目黒区"
     },
     {
-      "address": "東京都目黒区中央町1丁目",
-      "building_sqm": null,
-      "built": null,
+      "address": "東急目黒線 武蔵小山駅 徒歩13分 東京都目黒区目黒本町4丁目 建築年 (築年数) 2020年08月(築7年) 現況 居住中 主要採光面 - 掲載画像23枚",
+      "building_sqm": 67.19,
+      "built": "2020-08",
       "land_right": "所有権",
       "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 2890.0,
-      "property_type": null,
-      "source": "HOME'S",
-      "station": "東急東横線 学芸大学駅 徒歩14分 土地面積/間取り 38.29m2 3K",
-      "title": "目黒区中央町1丁目 中古戸建",
-      "url": "https://www.homes.co.jp/kodate/b-35007300000174/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区目黒本町4丁目",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
+      "land_sqm": 51.5,
+      "layout": "2SLDK",
       "price_man": 8780.0,
       "property_type": null,
       "source": "HOME'S",
-      "station": "東急目黒線 武蔵小山駅 徒歩13分 土地面積/間取り 51.5m2 2SLDK",
-      "title": "目黒区目黒本町4丁目 一戸建て",
+      "station": null,
+      "title": "中古一戸建て 目黒区目黒本町4丁目 一戸建て",
       "url": "https://www.homes.co.jp/kodate/b-1491230002330/",
       "ward": "目黒区"
     },
@@ -19959,7 +19911,7 @@
       "ward": "目黒区"
     },
     {
-      "address": "JR山手線 目黒駅 徒歩13分 東京都目黒区三田2丁目15 建築年 (築年数) 1999年05月(築28年) 現況 空家 主要採光面 - 掲載画像27枚 4日前 公開 閲覧済",
+      "address": "JR山手線 目黒駅 徒歩13分 東京都目黒区三田2丁目15 建築年 (築年数) 1999年05月(築28年) 現況 空家 主要採光面 - 掲載画像27枚 5日前 公開 閲覧済",
       "building_sqm": 42.06,
       "built": "1999-05",
       "land_right": "所有権",
@@ -20071,7 +20023,7 @@
       "ward": "目黒区"
     },
     {
-      "address": "東急東横線 都立大学駅 徒歩8分 東京都目黒区八雲1丁目 建築年 (築年数) 2022年09月(築5年) 現況 居住中 主要採光面 - 掲載画像19枚 6日前 公開 閲覧済",
+      "address": "東急東横線 都立大学駅 徒歩8分 東京都目黒区八雲1丁目 建築年 (築年数) 2022年09月(築5年) 現況 居住中 主要採光面 - 掲載画像19枚 7日前 公開 閲覧済",
       "building_sqm": 91.44,
       "built": "2022-09",
       "land_right": "所有権",
@@ -20146,7 +20098,7 @@
       "property_type": null,
       "source": "HOME'S",
       "station": null,
-      "title": "中古一戸建て 目黒区目黒本町5丁目中古戸建",
+      "title": "資料請求",
       "url": "https://www.homes.co.jp/kodate/b-35007090000219/",
       "ward": "目黒区"
     },
@@ -20295,22 +20247,6 @@
       "ward": "目黒区"
     },
     {
-      "address": "東急東横線 自由が丘駅 徒歩13分 東京都目黒区自由が丘3丁目 建築年 (築年数) 1993年09月(築34年) 現況 居住中 主要採光面 - 掲載画像19枚",
-      "building_sqm": 137.25,
-      "built": "1993-09",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": 148.61,
-      "layout": "4LDK",
-      "price_man": 25900.0,
-      "property_type": null,
-      "source": "HOME'S",
-      "station": null,
-      "title": "中古一戸建て 目黒区自由が丘3丁目 中古戸建",
-      "url": "https://www.homes.co.jp/kodate/b-1417040006439/",
-      "ward": "目黒区"
-    },
-    {
       "address": "東急目黒線 洗足駅 徒歩3分 東京都目黒区洗足2丁目 建築年 (築年数) 2013年11月(築14年) 現況 空家 主要採光面 南 掲載画像30枚",
       "building_sqm": 143.68,
       "built": "2013-11",
@@ -20354,24 +20290,8 @@
       "property_type": null,
       "source": "HOME'S",
       "station": null,
-      "title": "中古一戸建て 目黒区八雲4丁目 一戸建て",
+      "title": "見学予約",
       "url": "https://www.homes.co.jp/kodate/b-1491230002315/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東急東横線 学芸大学駅 徒歩13分 東京都目黒区柿の木坂3丁目 建築年 (築年数) 2024年02月(築3年) 現況 空家 主要採光面 北東 掲載画像15枚",
-      "building_sqm": 211.9,
-      "built": "2024-02",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": 158.8,
-      "layout": "4LDK",
-      "price_man": 62980.0,
-      "property_type": null,
-      "source": "HOME'S",
-      "station": null,
-      "title": "中古一戸建て 目黒区柿の木坂3丁目 中古戸建",
-      "url": "https://www.homes.co.jp/kodate/b-1358090022770/",
       "ward": "目黒区"
     },
     {
@@ -29511,5 +29431,5 @@
       "ward": "目黒区"
     }
   ],
-  "observed_at": "2026-12-04T19:06:00+00:00"
+  "observed_at": "2026-12-05T18:46:39+00:00"
 }
