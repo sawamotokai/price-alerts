@@ -2,7 +2,7 @@
   "coverage": {
     "ADCAST": true,
     "HOME'S": true,
-    "SUUMO": true,
+    "SUUMO": false,
     "fudousan.or.jp": false
   },
   "items": [
@@ -727,6 +727,22 @@
       "ward": "品川区"
     },
     {
+      "address": "都営浅草線 中延駅 徒歩6分 東京都品川区二葉4丁目 建築年 (築年数) 2010年09月(築17年) 現況 賃貸中 主要採光面 - 掲載画像13枚 5日前 公開 閲覧済",
+      "building_sqm": 49.56,
+      "built": "2010-09",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 32.29,
+      "layout": "1LDK",
+      "price_man": 5780.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "中古一戸建て 都営浅草線 中延駅 徒歩6分",
+      "url": "https://www.homes.co.jp/kodate/b-37263820000030/",
+      "ward": "品川区"
+    },
+    {
       "address": "京急本線 新馬場駅 徒歩3分 東京都品川区北品川2丁目13-5 建築年 (築年数) 1993年12月(築34年) 現況 空家 主要採光面 南 掲載画像19枚",
       "building_sqm": 67.55,
       "built": "1993-12",
@@ -807,6 +823,22 @@
       "ward": "品川区"
     },
     {
+      "address": "都営浅草線 中延駅 徒歩9分 東京都品川区豊町6丁目 建築年 (築年数) 2001年06月(築26年) 現況 居住中 主要採光面 東 掲載画像10枚",
+      "building_sqm": 85.81,
+      "built": "2001-06",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 43.86,
+      "layout": "3LDK",
+      "price_man": 8800.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "資料請求",
+      "url": "https://www.homes.co.jp/kodate/b-1557720000117/",
+      "ward": "品川区"
+    },
+    {
       "address": "京急本線 鮫洲駅 徒歩2分 東京都品川区東大井1丁目 建築年 (築年数) 2004年02月(築23年) 現況 居住中 主要採光面 - 掲載画像30枚",
       "building_sqm": 95.64,
       "built": "2004-02",
@@ -871,6 +903,38 @@
       "ward": "品川区"
     },
     {
+      "address": "都営浅草線 馬込駅 徒歩11分 東京都品川区西大井4丁目 建築年 (築年数) 2014年08月(築13年) 現況 居住中 主要採光面 - 掲載画像20枚",
+      "building_sqm": 99.97,
+      "built": "2014-08",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 54.17,
+      "layout": "3LDK",
+      "price_man": 10990.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "中古一戸建て 品川区西大井4丁目 中古戸建て",
+      "url": "https://www.homes.co.jp/kodate/b-1420270003393/",
+      "ward": "品川区"
+    },
+    {
+      "address": "東急大井町線 旗の台駅 徒歩6分 東京都品川区旗の台1丁目 建築年 (築年数) 2001年12月(築26年) 現況 居住中 主要採光面 南 掲載画像14枚",
+      "building_sqm": 126.62,
+      "built": "2001-12",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 104.16,
+      "layout": "4LDK",
+      "price_man": 12000.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "中古一戸建て 品川区旗の台1丁目 戸建て",
+      "url": "https://www.homes.co.jp/kodate/b-1417040007295/",
+      "ward": "品川区"
+    },
+    {
       "address": "東急目黒線 西小山駅 徒歩8分 東京都品川区荏原6丁目2-3 建築年 (築年数) 2003年01月(築24年) 現況 空家 主要採光面 南西 掲載画像30枚",
       "building_sqm": 116.82,
       "built": "2003-01",
@@ -919,7 +983,7 @@
       "ward": "品川区"
     },
     {
-      "address": "都営浅草線 戸越駅 徒歩6分 東京都品川区戸越1丁目 建築年 (築年数) 2020年04月(築7年) 現況 空家 主要採光面 - 掲載画像30枚 2日前 価格更新 閲覧済",
+      "address": "都営浅草線 戸越駅 徒歩6分 東京都品川区戸越1丁目 建築年 (築年数) 2020年04月(築7年) 現況 空家 主要採光面 - 掲載画像30枚 3日前 価格更新 閲覧済",
       "building_sqm": 96.45,
       "built": "2020-04",
       "land_right": "所有権",
@@ -935,23 +999,23 @@
       "ward": "品川区"
     },
     {
-      "address": "東急大井町線 中延駅 徒歩5分 東京都品川区中延3丁目 建築年 (築年数) 2018年03月(築9年) 現況 空家 主要採光面 - 掲載画像25枚",
+      "address": "東急大井町線 中延駅 徒歩5分 東京都品川区中延3丁目 建築年 (築年数) 2018年03月(築9年) 現況 空家 主要採光面 東 掲載画像30枚",
       "building_sqm": 139.12,
       "built": "2018-03",
       "land_right": "所有権",
       "land_right_status": "freehold",
       "land_sqm": 76.38,
-      "layout": "1SLDK",
+      "layout": "3SLDK",
       "price_man": 13800.0,
       "property_type": null,
       "source": "HOME'S",
       "station": null,
-      "title": "資料請求",
-      "url": "https://www.homes.co.jp/kodate/b-1242100008654/",
+      "title": "中古一戸建て 中延3丁目の戸建",
+      "url": "https://www.homes.co.jp/kodate/b-1200350005787/",
       "ward": "品川区"
     },
     {
-      "address": "都営浅草線 西馬込駅 徒歩5分 東京都品川区西大井5丁目25-18 建築年 (築年数) 2005年04月(築22年) 現況 居住中 主要採光面 - 掲載画像17枚 3日前 価格更新 閲覧済",
+      "address": "都営浅草線 西馬込駅 徒歩5分 東京都品川区西大井5丁目25-18 建築年 (築年数) 2005年04月(築22年) 現況 居住中 主要採光面 - 掲載画像17枚 4日前 価格更新 閲覧済",
       "building_sqm": 234.54,
       "built": "2005-04",
       "land_right": "所有権",
@@ -964,22 +1028,6 @@
       "station": null,
       "title": "資料請求",
       "url": "https://www.homes.co.jp/kodate/b-1357690020703/",
-      "ward": "品川区"
-    },
-    {
-      "address": "東京都品川区戸越3丁目",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 15000.0,
-      "property_type": null,
-      "source": "HOME'S",
-      "station": "都営浅草線 戸越駅 徒歩2分 土地面積/間取り 108.57m2 4DK",
-      "title": "戸越3丁目一戸建て",
-      "url": "https://www.homes.co.jp/kodate/b-1505100000031/",
       "ward": "品川区"
     },
     {
@@ -999,17 +1047,17 @@
       "ward": "品川区"
     },
     {
-      "address": "JR山手線 大崎駅 徒歩7分 東京都品川区西品川3丁目 建築年 (築年数) 2018年02月(築9年) 現況 居住中 主要採光面 - 掲載画像28枚",
-      "building_sqm": 104.93,
-      "built": "2018-02",
+      "address": "東京都品川区西品川3丁目",
+      "building_sqm": null,
+      "built": null,
       "land_right": "所有権",
       "land_right_status": "freehold",
-      "land_sqm": 87.27,
-      "layout": "2LDK",
+      "land_sqm": null,
+      "layout": null,
       "price_man": 16500.0,
       "property_type": null,
       "source": "HOME'S",
-      "station": null,
+      "station": "JR山手線 大崎駅 徒歩7分 土地面積/間取り 87.27m2 2LDK",
       "title": "資料請求",
       "url": "https://www.homes.co.jp/kodate/b-35012220000002/",
       "ward": "品川区"
@@ -1044,6 +1092,22 @@
       "station": null,
       "title": "資料請求",
       "url": "https://www.homes.co.jp/kodate/b-35012110000007/",
+      "ward": "品川区"
+    },
+    {
+      "address": "東急池上線 大崎広小路駅 徒歩3分 東京都品川区大崎4丁目 建築年 (築年数) 2008年08月(築19年) 現況 居住中 主要採光面 南西 掲載画像7枚 5日前 公開 閲覧済",
+      "building_sqm": 209.7,
+      "built": "2008-08",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 148.76,
+      "layout": "6SLDK",
+      "price_man": 31900.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "見学予約",
+      "url": "https://www.homes.co.jp/kodate/b-1244810012623/",
       "ward": "品川区"
     },
     {
@@ -1220,6 +1284,22 @@
       "station": "JR横須賀線「西大井」徒歩13分",
       "title": "■ 3駅複数路線利用可能!品川区西大井で叶える自由設計の住まい♪",
       "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_21924358/",
+      "ward": "品川区"
+    },
+    {
+      "address": "東京都品川区西大井5",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 5490.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR横須賀線「西大井」徒歩10分",
+      "title": "■洗練された上質な空間Luxsisシリーズ■明るく開放感溢れる設計",
+      "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_20935078/",
       "ward": "品川区"
     },
     {
@@ -1751,6 +1831,22 @@
       "ward": "品川区"
     },
     {
+      "address": "東京都品川区大崎3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 7500.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「大崎広小路」徒歩5分",
+      "title": "【総額1.3億円台】「大崎」駅徒歩7分の好立地に叶える理想の私邸",
+      "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22358018/",
+      "ward": "品川区"
+    },
+    {
       "address": "東京都品川区中延6",
       "building_sqm": null,
       "built": null,
@@ -1924,22 +2020,6 @@
       "station": "都営浅草線「中延」徒歩4分",
       "title": "■ 【品川区中延4丁目】駅徒歩4分の利便性。約19坪の建築条件なし売地",
       "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_21427037/",
-      "ward": "品川区"
-    },
-    {
-      "address": "東京都品川区大崎3",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 7980.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急池上線「大崎広小路」徒歩4分",
-      "title": "『大崎駅6分×更地』陽当り良好な山手線アドレス 生活利便性も備えた希少立地",
-      "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_21976413/",
       "ward": "品川区"
     },
     {
@@ -2407,22 +2487,6 @@
       "ward": "品川区"
     },
     {
-      "address": "東京都品川区大井7",
-      "building_sqm": null,
-      "built": "2005-08",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": "2LDK",
-      "price_man": 8980.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "JR京浜東北線「大森」徒歩13分",
-      "title": "大井7(大森駅) 8980万円",
-      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_21685812/",
-      "ward": "品川区"
-    },
-    {
       "address": "東京都品川区戸越3-10-14",
       "building_sqm": null,
       "built": "2013-12",
@@ -2551,6 +2615,38 @@
       "ward": "品川区"
     },
     {
+      "address": "東京都品川区中延5",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 9180.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急大井町線「荏原町」徒歩4分",
+      "title": "荏原町駅4分で、この価格。理由も含めて、同じ間口の新築と一緒にお見せします",
+      "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22358047/",
+      "ward": "品川区"
+    },
+    {
+      "address": "東京都品川区中延5",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 9180.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急大井町線「荏原町」徒歩4分",
+      "title": "【駅近好立地】中延5丁目、駅徒歩4分×8.2m公道×利便性に優れた土地",
+      "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22358061/",
+      "ward": "品川区"
+    },
+    {
       "address": "東京都品川区東品川1",
       "building_sqm": null,
       "built": null,
@@ -2596,6 +2692,22 @@
       "station": "京急本線「新馬場」徒歩6分",
       "title": "新馬場駅徒歩6分/参考プラン:4LDK+車庫/建物プレゼンテーション可能",
       "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_20952452/",
+      "ward": "品川区"
+    },
+    {
+      "address": "東京都品川区西五反田6",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 9480.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急目黒線「不動前」徒歩10分",
+      "title": "■ 3駅5路線利用可能!山手線「五反田」駅徒歩圏内で叶える自由設計の住まい",
+      "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_21586192/",
       "ward": "品川区"
     },
     {
@@ -2756,6 +2868,38 @@
       "station": "京急本線「新馬場」徒歩7分",
       "title": "東品川1(新馬場駅) 9800万円",
       "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_77576134/",
+      "ward": "品川区"
+    },
+    {
+      "address": "東京都品川区小山2",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 9880.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急目黒線「武蔵小山」徒歩6分",
+      "title": "武蔵小山駅徒歩6分、緑道公園に隣接する3LDK+車庫の参考プラン",
+      "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22138164/",
+      "ward": "品川区"
+    },
+    {
+      "address": "東京都品川区小山2",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 9880.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急目黒線「武蔵小山」徒歩6分",
+      "title": "【当日見学可】土地と自由設計建物含めなんと『9880万円~』",
+      "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22327302/",
       "ward": "品川区"
     },
     {
@@ -2925,7 +3069,7 @@
       "land_right": "所有権",
       "land_right_status": "freehold",
       "land_sqm": null,
-      "layout": "4DK",
+      "layout": "2K",
       "price_man": 10500.0,
       "property_type": null,
       "source": "SUUMO",
@@ -3474,8 +3618,24 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "JR山手線「大崎」徒歩11分",
-      "title": "西品川1(大崎駅) 1億2260万円",
+      "title": "◇所有権◇売主◇三方角地につき日当たり通風良好◇山手線『大崎』駅徒歩9分",
       "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_21965241/",
+      "ward": "品川区"
+    },
+    {
+      "address": "東京都品川区大井2",
+      "building_sqm": null,
+      "built": "2026-08",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "2LDK+S(納戸)",
+      "price_man": 12480.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR京浜東北線「大井町」徒歩8分",
+      "title": "大井町駅8分!16.3帖LDKの築浅戸建♪",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22361101/",
       "ward": "品川区"
     },
     {
@@ -4167,6 +4327,22 @@
       "ward": "品川区"
     },
     {
+      "address": "東京都品川区二葉3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 14300.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR横須賀線「西大井」徒歩3分",
+      "title": "弊社売主のため、安心してお取引いただけます。",
+      "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22314963/",
+      "ward": "品川区"
+    },
+    {
       "address": "東京都品川区中延4",
       "building_sqm": null,
       "built": null,
@@ -4265,6 +4441,22 @@
     {
       "address": "東京都品川区西大井5",
       "building_sqm": null,
+      "built": "2005-04",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "5LDKK+S(納戸)",
+      "price_man": 14700.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "都営浅草線「馬込」徒歩5分",
+      "title": "空と繋がる屋上と愛車眠る地下室。品川区西大井で叶える、大人の秘密基地!!",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22366106/",
+      "ward": "品川区"
+    },
+    {
+      "address": "東京都品川区西大井5",
+      "building_sqm": null,
       "built": null,
       "land_right": "所有権",
       "land_right_status": "freehold",
@@ -4308,6 +4500,22 @@
       "station": "JR山手線「五反田」徒歩12分",
       "title": "【JR「五反田」徒歩12分、LDK約21帖、設備仕様充実】◆高台立地につき眺望良",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22324474/",
+      "ward": "品川区"
+    },
+    {
+      "address": "東京都品川区西大井4",
+      "building_sqm": null,
+      "built": "2022-04",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "1LDK+S(納戸)",
+      "price_man": 15000.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "都営浅草線「馬込」徒歩10分",
+      "title": "西大井4(馬込駅) 1億5000万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_22342134/",
       "ward": "品川区"
     },
     {
@@ -4436,22 +4644,6 @@
       "station": "JR京浜東北線「大森」徒歩13分",
       "title": "■ こだわりの注文住宅を品川区大井5丁目で実現!ゆとりのある約36.9坪♪",
       "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22332824/",
-      "ward": "品川区"
-    },
-    {
-      "address": "東京都品川区二葉3",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 15900.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "JR横須賀線「西大井」徒歩3分",
-      "title": "弊社売主のため、安心してお取引いただけます。",
-      "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22314963/",
       "ward": "品川区"
     },
     {
@@ -5321,7 +5513,7 @@
     {
       "address": "東京都品川区北品川6",
       "building_sqm": null,
-      "built": null,
+      "built": "2026",
       "land_right": "所有権",
       "land_right_status": "freehold",
       "land_sqm": null,
@@ -5330,7 +5522,7 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "JR山手線「大崎」徒歩13分",
-      "title": "水害等ハザードリスクの低い眺望の良い立地です!≪建築条件ありません≫",
+      "title": "2026年新設・検査済証のある、耐久性の高いコンクリート造の擁壁です。",
       "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22244503/",
       "ward": "品川区"
     },
@@ -5412,6 +5604,22 @@
       "station": "JR山手線「五反田」徒歩10分",
       "title": "池田山の品格を纏う、約49坪の邸宅地。理想の住まいを此処に。",
       "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22123492/",
+      "ward": "品川区"
+    },
+    {
+      "address": "東京都品川区東五反田5",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 51680.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR山手線「五反田」徒歩10分",
+      "title": "東急目黒線徒歩5分の利便性と資産価値!建物140m2のゆとり",
+      "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22355797/",
       "ward": "品川区"
     },
     {
@@ -5572,6 +5780,22 @@
       "station": "都営浅草線「馬込」徒歩5分",
       "title": "■建物面積234.54m2■開放的なルーフバルコニー付き■三台駐車可",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_21671697/",
+      "ward": "品川区"
+    },
+    {
+      "address": "東京都品川区大井7",
+      "building_sqm": null,
+      "built": "2005-08",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "2LDK",
+      "price_man": null,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR京浜東北線「大森」徒歩13分",
+      "title": "大井7(大森駅) 8480万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_21685812/",
       "ward": "品川区"
     },
     {
@@ -5746,7 +5970,7 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "湘南新宿ライン宇須「西大井」徒歩9分",
-      "title": "大井5(西大井駅) 2億9800万円",
+      "title": "大井5(西大井駅) 2億5000万円",
       "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_21328683/",
       "ward": "品川区"
     },
@@ -5767,7 +5991,7 @@
       "ward": "品川区"
     },
     {
-      "address": "東京都品川区中延3",
+      "address": "東京都品川区小山台1",
       "building_sqm": null,
       "built": "2024-10",
       "land_right": "所有権",
@@ -5777,25 +6001,9 @@
       "price_man": null,
       "property_type": null,
       "source": "SUUMO",
-      "station": "都営浅草線「中延」徒歩5分",
+      "station": "東急目黒線「武蔵小山」徒歩7分",
       "title": "■ 「武蔵小山」駅徒歩7分!林試の森公園近く緑豊かな環境を享受する全3区画",
       "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_21501846/",
-      "ward": "品川区"
-    },
-    {
-      "address": "東京都品川区西五反田6",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急目黒線「不動前」徒歩10分",
-      "title": "■ 3駅5路線利用可能!山手線「五反田」駅徒歩圏内で叶える自由設計の住まい",
-      "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_21586192/",
       "ward": "品川区"
     },
     {
@@ -5831,7 +6039,7 @@
       "ward": "品川区"
     },
     {
-      "address": "東京都品川区中延3",
+      "address": "東京都品川区小山台1",
       "building_sqm": null,
       "built": "2024-10",
       "land_right": "所有権",
@@ -5841,7 +6049,7 @@
       "price_man": null,
       "property_type": null,
       "source": "SUUMO",
-      "station": "都営浅草線「中延」徒歩5分",
+      "station": "東急目黒線「武蔵小山」徒歩7分",
       "title": "■ 浅草線・大井町線「中延」駅徒歩5分!3路線利用可能な利便性の高い立地",
       "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_21748736/",
       "ward": "品川区"
@@ -5940,6 +6148,22 @@
       "station": "東急目黒線「武蔵小山」徒歩8分",
       "title": "小山1(武蔵小山駅) 8980万円",
       "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_21954177/",
+      "ward": "品川区"
+    },
+    {
+      "address": "東京都品川区大崎3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": null,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「大崎広小路」徒歩4分",
+      "title": "『大崎駅6分×更地』陽当り良好な山手線アドレス 生活利便性も備えた希少立地",
+      "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_21976413/",
       "ward": "品川区"
     },
     {
@@ -6158,7 +6382,7 @@
       "land_right_status": "freehold",
       "land_sqm": 49.21,
       "layout": null,
-      "price_man": 4080.0,
+      "price_man": 3980.0,
       "property_type": "land",
       "source": "ADCAST",
       "station": "雑色駅 徒歩9分",
@@ -6494,7 +6718,7 @@
       "land_right_status": "freehold",
       "land_sqm": 83.79,
       "layout": null,
-      "price_man": 7480.0,
+      "price_man": 7380.0,
       "property_type": "land",
       "source": "ADCAST",
       "station": "西馬込駅 徒歩10分",
@@ -6532,6 +6756,22 @@
       "station": "大森駅 徒歩10分",
       "title": "詳細を見る 詳細",
       "url": "https://www.ad-cast.info/sch/detail.php?div=015&k_number=s137260905a",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区東雪谷２丁目",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 100.56,
+      "layout": null,
+      "price_man": 7980.0,
+      "property_type": "land",
+      "source": "ADCAST",
+      "station": "石川台駅 徒歩3分",
+      "title": "詳細を見る 詳細",
+      "url": "https://www.ad-cast.info/sch/detail.php?div=021&k_number=26047960827c",
       "ward": "大田区"
     },
     {
@@ -6612,22 +6852,6 @@
       "station": "梅屋敷駅 徒歩3分",
       "title": "詳細を見る 詳細",
       "url": "https://www.ad-cast.info/sch/detail.php?div=015&k_number=s137261116b",
-      "ward": "大田区"
-    },
-    {
-      "address": "東京都大田区東雪谷２丁目",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": 100.56,
-      "layout": null,
-      "price_man": 8480.0,
-      "property_type": "land",
-      "source": "ADCAST",
-      "station": "石川台駅 徒歩3分",
-      "title": "詳細を見る 詳細",
-      "url": "https://www.ad-cast.info/sch/detail.php?div=021&k_number=26047960827c",
       "ward": "大田区"
     },
     {
@@ -6887,22 +7111,6 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区久が原３丁目",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": 131.87,
-      "layout": null,
-      "price_man": 10800.0,
-      "property_type": "land",
-      "source": "ADCAST",
-      "station": "久が原駅 徒歩9分",
-      "title": "詳細を見る 詳細",
-      "url": "https://www.ad-cast.info/sch/detail.php?div=021&k_number=26047960528b",
-      "ward": "大田区"
-    },
-    {
       "address": "東京都大田区南千束１丁目",
       "building_sqm": null,
       "built": null,
@@ -6935,6 +7143,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区東雪谷２丁目",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 123.63,
+      "layout": null,
+      "price_man": 11980.0,
+      "property_type": "land",
+      "source": "ADCAST",
+      "station": "石川台駅 徒歩3分",
+      "title": "詳細を見る 詳細",
+      "url": "https://www.ad-cast.info/sch/detail.php?div=021&k_number=26047960827b",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区南千束１丁目",
       "building_sqm": null,
       "built": null,
@@ -6948,22 +7172,6 @@
       "station": "北千束駅 徒歩6分",
       "title": "詳細を見る 詳細",
       "url": "https://www.ad-cast.info/sch/detail.php?div=021&k_number=26047961112b",
-      "ward": "大田区"
-    },
-    {
-      "address": "東京都大田区東雪谷２丁目",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": 123.63,
-      "layout": null,
-      "price_man": 12180.0,
-      "property_type": "land",
-      "source": "ADCAST",
-      "station": "石川台駅 徒歩3分",
-      "title": "詳細を見る 詳細",
-      "url": "https://www.ad-cast.info/sch/detail.php?div=021&k_number=26047960827b",
       "ward": "大田区"
     },
     {
@@ -7143,6 +7351,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区仲六郷4",
+      "building_sqm": null,
+      "built": "1961-03",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "2K",
+      "price_man": 680.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "京急本線「六郷土手」徒歩4分",
+      "title": "駅まで平坦徒歩4分の立地!機能的な間取りで、仕事も趣味も充実した生活を!",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_20625578/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区本羽田1-15-11",
       "building_sqm": null,
       "built": "1977-12",
@@ -7220,6 +7444,22 @@
       "station": "京急本線「平和島」徒歩5分",
       "title": "大森西2(平和島駅) 2200万円",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22167484/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区上池台1",
+      "building_sqm": null,
+      "built": "1976-01",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "3DK",
+      "price_man": 2280.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「長原」徒歩5分",
+      "title": "上池台1(長原駅) 2280万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22227862/",
       "ward": "大田区"
     },
     {
@@ -7602,7 +7842,7 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "京急本線「大森町」徒歩12分",
-      "title": "土地+建物総額5280万・間取り変更カラーセレクトご自由に選択変更可能です",
+      "title": "土地+建物総額5280万~!間取り変更・カラーセレクトで自分好みの住空間に",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22108158/",
       "ward": "大田区"
     },
@@ -8791,6 +9031,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区鵜の木2",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 5400.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急多摩川線「鵜の木」徒歩2分",
+      "title": "<完全自由設計>南東側約6.1m道路に面した陽だまり。参考プラン公開中!",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22363124/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区中馬込1",
       "building_sqm": null,
       "built": "1994-07",
@@ -9223,22 +9479,6 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区西六郷2-43-1",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 5830.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "京急本線「雑色」徒歩10分",
-      "title": "京急不動産売主物件♪残り1区画!通風採光良好な角地♪",
-      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21172417/",
-      "ward": "大田区"
-    },
-    {
       "address": "東京都大田区久が原4",
       "building_sqm": null,
       "built": null,
@@ -9255,6 +9495,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区南馬込1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 5880.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "都営浅草線「馬込」徒歩12分",
+      "title": "南馬込1(馬込駅) 5880万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21842731/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区池上8",
       "building_sqm": null,
       "built": null,
@@ -9268,6 +9524,22 @@
       "station": "東急池上線「池上」徒歩10分",
       "title": "◆ゆとりある約9m公道面◆池上線「池上」駅まで徒歩10分◆建物参考プラン有",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22325164/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区東雪谷5",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 5880.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「石川台」徒歩11分",
+      "title": "東雪谷5(石川台駅) 5880万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_78434812/",
       "ward": "大田区"
     },
     {
@@ -9559,6 +9831,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区池上8",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 5980.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「池上」徒歩10分",
+      "title": "池上8(池上駅) 5980万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22360420/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区中央2-22-22",
       "building_sqm": null,
       "built": "2011-10",
@@ -9671,22 +9959,6 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区東矢口1",
-      "building_sqm": null,
-      "built": "2006-09",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": "3K",
-      "price_man": 6180.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急池上線「蓮沼」徒歩6分",
-      "title": "東矢口1(蓮沼駅) 6180万円",
-      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22126687/",
-      "ward": "大田区"
-    },
-    {
       "address": "東京都大田区大森東2-29-11",
       "building_sqm": null,
       "built": "2021-12",
@@ -9700,22 +9972,6 @@
       "station": "京急本線「大森町」徒歩8分",
       "title": "大森東2(大森町駅) 6180万円",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_78731349/",
-      "ward": "大田区"
-    },
-    {
-      "address": "東京都大田区東雪谷5",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 6180.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急池上線「石川台」徒歩11分",
-      "title": "東雪谷5(石川台駅) 6180万円",
-      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21410582/",
       "ward": "大田区"
     },
     {
@@ -9972,6 +10228,22 @@
       "station": "都営浅草線「馬込」徒歩10分",
       "title": "総額7780万円!~中馬込で始めるあなただけの理想のマイライフ~",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22301643/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区中馬込1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 6280.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "都営浅草線「馬込」徒歩11分",
+      "title": "◆3路線4駅徒歩圏の売地◆車庫付きプラン有◆お好きなハウスメーカーで建築可",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22359321/",
       "ward": "大田区"
     },
     {
@@ -10548,6 +10820,22 @@
       "station": "京急本線「雑色」徒歩9分",
       "title": "☆リフォーム済×太陽光発電!屋上ルーフバルコニーのある家☆",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22355750/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区西六郷2",
+      "building_sqm": null,
+      "built": "2007-06",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "1LDK+2S(納戸)",
+      "price_man": 6899.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "京急本線「雑色」徒歩9分",
+      "title": "12(土)13(日)は見学予約からご案内受付♪平日・電話可♪即日見学大歓迎",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22360732/",
       "ward": "大田区"
     },
     {
@@ -11255,7 +11543,7 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区南馬込4",
+      "address": "東京都大田区東嶺町",
       "building_sqm": null,
       "built": null,
       "land_right": "所有権",
@@ -11265,25 +11553,9 @@
       "price_man": 7480.0,
       "property_type": null,
       "source": "SUUMO",
-      "station": "都営浅草線「西馬込」徒歩10分",
-      "title": "【ADCAST】駅10分×土地25坪の2階建可能♪間取りあり!南西角地含む",
-      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21263003/",
-      "ward": "大田区"
-    },
-    {
-      "address": "東京都大田区南馬込4",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 7480.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "都営浅草線「西馬込」徒歩9分",
-      "title": "◆都営浅草線「西馬込」駅徒歩9分の立地!◆更地◆建築条件ありません!",
-      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21715085/",
+      "station": "東急池上線「久が原」徒歩3分",
+      "title": "東嶺町(久が原駅) 7480万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21321659/",
       "ward": "大田区"
     },
     {
@@ -11303,6 +11575,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区西蒲田4",
+      "building_sqm": null,
+      "built": "2009-09",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "2LDK+S(納戸)",
+      "price_man": 7490.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR京浜東北線「蒲田」徒歩12分",
+      "title": "西蒲田4(蒲田駅) 7490万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22134201/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区西糀谷1",
       "building_sqm": null,
       "built": "2023-09",
@@ -11316,22 +11604,6 @@
       "station": "京急本線「京急蒲田」徒歩8分",
       "title": "来年2月にお住み替えのため大幅価格改定されました♪内覧いつでも承ります!",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22134891/",
-      "ward": "大田区"
-    },
-    {
-      "address": "東京都大田区東馬込1",
-      "building_sqm": null,
-      "built": "2000-06",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": 23.9,
-      "layout": "3LDK",
-      "price_man": 7499.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "都営浅草線「馬込」徒歩6分",
-      "title": "複数路線利用可能■最寄駅徒歩6分■食洗機■浴室乾燥機■全居室フローリング",
-      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_21594953/",
       "ward": "大田区"
     },
     {
@@ -11655,6 +11927,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区東馬込2",
+      "building_sqm": null,
+      "built": "2009-11",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "3LDK",
+      "price_man": 7680.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "都営浅草線「馬込」徒歩9分",
+      "title": "12(土)13(日)は見学予約からご案内受付♪平日・電話可♪即日見学大歓迎",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22360673/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区久が原4",
       "building_sqm": null,
       "built": null,
@@ -11714,7 +12002,7 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "京急本線「京急蒲田」徒歩5分",
-      "title": "【現在空室】京急蒲田駅徒歩5分!南向き2016年築・広々駐車場付き中古戸建",
+      "title": "【京急蒲田徒歩5分×車庫付】小学校徒歩3分圏!18帖LDKの築浅南向き戸建",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_21395289/",
       "ward": "大田区"
     },
@@ -11812,6 +12100,22 @@
       "station": "東京モノレール「整備場」徒歩23分",
       "title": "■2路線利用可能■陽当り良好■建築条件なし",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22109141/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区田園調布南",
+      "building_sqm": null,
+      "built": "2010-12",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "2LDK+S(納戸)",
+      "price_man": 7980.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急多摩川線「沼部」徒歩4分",
+      "title": "田園調布南(沼部駅) 7980万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_21970152/",
       "ward": "大田区"
     },
     {
@@ -11988,6 +12292,54 @@
       "station": "JR京浜東北線「大森」徒歩10分",
       "title": "◆JR「大森」駅まで徒歩10分◆更地渡し◆お好きなハウスメーカーで建築可能",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22304417/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区東雪谷2",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 7980.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「石川台」徒歩3分",
+      "title": "自由設計で建築頂けます!参考プラン2プランご用意ございます♪",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22361020/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区山王3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 7980.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR京浜東北線「大森」徒歩10分",
+      "title": "【大森駅徒歩10分】山王3丁目・約36坪の更地!商業地域で自由な建築計画を",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22364788/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区久が原2",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 7980.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「久が原」徒歩15分",
+      "title": "久が原2(久が原駅) 7980万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22366064/",
       "ward": "大田区"
     },
     {
@@ -12420,6 +12772,22 @@
       "station": "京急本線「京急蒲田」徒歩15分",
       "title": "西糀谷2(京急蒲田駅) 8380万円",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_21963211/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区南雪谷5-14-1",
+      "building_sqm": null,
+      "built": "1982-04",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "3LDK",
+      "price_man": 8380.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「御嶽山」徒歩11分",
+      "title": "南雪谷5(御嶽山駅) 8380万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22363127/",
       "ward": "大田区"
     },
     {
@@ -12978,7 +13346,7 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "JR京浜東北線「大森」徒歩10分",
-      "title": "山王2(大森駅) 9000万円",
+      "title": "◇京浜東北線『大森』駅徒歩10分の中古戸建◇山王アドレスに佇む3LDK",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22343154/",
       "ward": "大田区"
     },
@@ -13735,6 +14103,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区東馬込1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 9500.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "都営浅草線「馬込」徒歩10分",
+      "title": "【延床面積120m2超×総額1.3億円台】馬込で叶える、開放感あふれる住空間",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22358002/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区西糀谷1",
       "building_sqm": null,
       "built": "2009-04",
@@ -14215,6 +14599,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区山王1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 9980.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR京浜東北線「大森」徒歩10分",
+      "title": "\\\\建築条件無 × 更地渡し//〈土地面積(実測)82.76m2〉",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22359670/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区久が原6",
       "building_sqm": null,
       "built": null,
@@ -14372,6 +14772,22 @@
       "station": "京急空港線「穴守稲荷」徒歩5分",
       "title": "【入札物件】価格は最低売却価格です。",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22316614/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区南久が原1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 10600.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「千鳥町」徒歩5分",
+      "title": "南久が原1(千鳥町駅) 1億600万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21717057/",
       "ward": "大田区"
     },
     {
@@ -14711,6 +15127,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区新蒲田3",
+      "building_sqm": null,
+      "built": "2009-06",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "4LDK",
+      "price_man": 11180.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR京浜東北線「蒲田」徒歩15分",
+      "title": "12(土)13(日)は見学予約からご案内受付♪平日・電話可♪即日見学大歓迎",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22360790/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区上池台3",
       "building_sqm": null,
       "built": null,
@@ -14967,6 +15399,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区田園調布5",
+      "building_sqm": null,
+      "built": "2010-10",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "2LDK+S(納戸)",
+      "price_man": 11800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急目黒線「田園調布」徒歩13分",
+      "title": "田園調布5(田園調布駅) 1億1800万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22362541/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区久が原6",
       "building_sqm": null,
       "built": null,
@@ -15044,6 +15492,22 @@
       "station": "東急池上線「洗足池」徒歩6分",
       "title": "南千束1(洗足池駅) 1億1980万円",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22297035/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区東雪谷2",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 11980.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「石川台」徒歩3分",
+      "title": "自由設計で建築頂ける土地物件です♪お気軽に詳細お問合せください!",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22361047/",
       "ward": "大田区"
     },
     {
@@ -15186,38 +15650,6 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "東急池上線「御嶽山」徒歩5分",
-      "title": "田園調布本町(御嶽山駅) 1億2500万円",
-      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22196507/",
-      "ward": "大田区"
-    },
-    {
-      "address": "東京都大田区田園調布本町",
-      "building_sqm": null,
-      "built": "2017-12",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": "2LDK",
-      "price_man": 12500.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急池上線「御嶽山」徒歩5分",
-      "title": "2017年10月築の約19.8畳のゆったりとしたLDKが魅力な中古戸建",
-      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22206082/",
-      "ward": "大田区"
-    },
-    {
-      "address": "東京都大田区田園調布本町",
-      "building_sqm": null,
-      "built": "2017-12",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": "2LDK+S(納戸)",
-      "price_man": 12500.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急池上線「御嶽山」徒歩5分",
       "title": "・東急池上線「御嶽山」駅 徒歩5分/2LDK+S+グルニエ・",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22210008/",
       "ward": "大田区"
@@ -15300,6 +15732,22 @@
       "station": "東急池上線「石川台」徒歩10分",
       "title": "内外フルリノベーション×駐車場2台/商店街の温かみを身近に感じる「東雪谷」",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22082412/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区東雪谷5",
+      "building_sqm": null,
+      "built": "2015-03",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 39.7,
+      "layout": "4LDK",
+      "price_man": 12800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「石川台」徒歩10分",
+      "title": "12月末リノベーション完了予定♪室内お気軽に内見ください♪",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22087883/",
       "ward": "大田区"
     },
     {
@@ -15847,6 +16295,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区田園調布4",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 14480.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「田園調布」徒歩12分",
+      "title": "■□■ 建築条件なし売地 ■□■お好きなハウスメーカーで建築できます♪",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21681747/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区久が原5",
       "building_sqm": null,
       "built": "2016-06",
@@ -16103,6 +16567,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区山王1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 14990.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR京浜東北線「大森」徒歩3分",
+      "title": "◆JR大森駅まで徒歩3分◆南側公道面◆閑静な山王1丁目◆建物参考プラン有",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22067033/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区久が原1",
       "building_sqm": null,
       "built": "2006-12",
@@ -16295,6 +16775,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区久が原1",
+      "building_sqm": null,
+      "built": "2006-02",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "2LDK+2S(納戸)",
+      "price_man": 15000.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「御嶽山」徒歩14分",
+      "title": "2LDK+2S■ホームエレベーター■地下1階付2階建■地下車庫17m2以上",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22347929/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区南千束1",
       "building_sqm": null,
       "built": null,
@@ -16484,6 +16980,22 @@
       "station": "京急本線「大森町」徒歩7分",
       "title": "建築条件なし売地■視界に広がりのある角地■更地渡し■土地面積約41坪",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21045666/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区大森西5",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 15990.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "京急本線「大森町」徒歩7分",
+      "title": "【駅チカ】公道×公道の角地!建築条件無!お好きなメーカーで建築できます!",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21344423/",
       "ward": "大田区"
     },
     {
@@ -16727,6 +17239,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区南馬込4",
+      "building_sqm": null,
+      "built": "1993-03",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "3LDK+S(納戸)",
+      "price_man": 16980.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "都営浅草線「西馬込」徒歩12分",
+      "title": "南馬込の賃貸併用住宅|月24.3万円の家賃収入で叶える「ゆとりある暮らし」",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22365068/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区南蒲田3",
       "building_sqm": null,
       "built": null,
@@ -16786,7 +17314,7 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "東急東横線「多摩川」徒歩9分",
-      "title": "【三井ホーム参考プラン有】◆平坦地◆建物200m2建築可◆土地70坪超",
+      "title": "田園調布アドレス土地建物22800万延床200m2のゆとり参考プラン有",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22351925/",
       "ward": "大田区"
     },
@@ -16807,7 +17335,7 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区田園調布5",
+      "address": "東京都大田区西糀谷4",
       "building_sqm": null,
       "built": null,
       "land_right": "所有権",
@@ -16817,13 +17345,13 @@
       "price_man": 17800.0,
       "property_type": null,
       "source": "SUUMO",
-      "station": "東急東横線「田園調布」徒歩11分",
+      "station": "京急空港線「糀谷」徒歩5分",
       "title": "【ADCAST限定物件】大森駅5分×土地30坪超!4LDK間取り公開中♪",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21659054/",
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区田園調布5",
+      "address": "東京都大田区西糀谷4",
       "building_sqm": null,
       "built": null,
       "land_right": "所有権",
@@ -16833,7 +17361,7 @@
       "price_man": 17800.0,
       "property_type": null,
       "source": "SUUMO",
-      "station": "東急東横線「田園調布」徒歩11分",
+      "station": "京急空港線「糀谷」徒歩5分",
       "title": "自由設計頂ける土地物件♪新築戸建への切り替え前!土地販売となります。",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21920326/",
       "ward": "大田区"
@@ -16887,7 +17415,7 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区田園調布5",
+      "address": "東京都大田区西糀谷4",
       "building_sqm": null,
       "built": null,
       "land_right": "所有権",
@@ -16897,7 +17425,7 @@
       "price_man": 17800.0,
       "property_type": null,
       "source": "SUUMO",
-      "station": "東急東横線「田園調布」徒歩11分",
+      "station": "京急空港線「糀谷」徒歩5分",
       "title": "自由設計頂ける土地物件♪高台で閑静な住宅地♪間口も広い整形地です!",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22247399/",
       "ward": "大田区"
@@ -16996,6 +17524,22 @@
       "station": "東急東横線「田園調布」徒歩3分",
       "title": "◆大田区田園調布2丁目◆閑静な住宅街◆整形地◆「田園調布」駅徒歩3分の立地",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21946248/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区上池台4",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 18780.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急大井町線「旗の台」徒歩10分",
+      "title": "長原駅のアドキャスト上池台支店へ!物件をご用意してお待ちしております♪",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21414678/",
       "ward": "大田区"
     },
     {
@@ -17138,6 +17682,22 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "東急池上線「久が原」徒歩4分",
+      "title": "◆東急リバブル◆久が原駅徒歩4分の好立地!開放感のある北西の角地です。",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22257925/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区東嶺町",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 19990.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「久が原」徒歩4分",
       "title": "東嶺町(久が原駅) 1億9990万円",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22347157/",
       "ward": "大田区"
@@ -17172,6 +17732,22 @@
       "station": "JR京浜東北線「大森」徒歩9分",
       "title": "山王1(大森駅) 2億500万円",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22347144/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区山王1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 20500.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR京浜東北線「大森」徒歩10分",
+      "title": "◆3路線利用可能な立地◆南向き◆ビルトイン車庫付き4SLDKプラン有",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22360135/",
       "ward": "大田区"
     },
     {
@@ -17527,6 +18103,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区大森西5",
+      "building_sqm": null,
+      "built": "2019-07",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "5LDK",
+      "price_man": 29000.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "京急本線「大森町」徒歩9分",
+      "title": "2019年7月築 住友林業(株)施工の長期優良住宅 5SLDK+ガレージ",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22367502/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区田園調布4",
       "building_sqm": null,
       "built": null,
@@ -17556,6 +18148,22 @@
       "station": "東急東横線「田園調布」徒歩10分",
       "title": "田園調布4(田園調布駅) 2億9000万円",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22171124/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区田園調布4",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 29000.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「田園調布」徒歩9分",
+      "title": "当社限定企画 先行にて現地見学会予約受付中",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22306605/",
       "ward": "大田区"
     },
     {
@@ -17620,6 +18228,22 @@
       "station": "東急東横線「田園調布」徒歩10分",
       "title": "【「田園調布」徒歩10分、富士山ビュー、122坪以上、高台】◆富士山を借景・",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_79029602/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区東雪谷4",
+      "building_sqm": null,
+      "built": "2010-04",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "4LDK",
+      "price_man": 29800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「洗足池」徒歩10分",
+      "title": "東雪谷4(洗足池駅) 2億9800万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22342184/",
       "ward": "大田区"
     },
     {
@@ -17911,7 +18535,7 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区田園調布2",
+      "address": "東京都大田区田園調布1",
       "building_sqm": null,
       "built": null,
       "land_right": "所有権",
@@ -17921,9 +18545,9 @@
       "price_man": 33000.0,
       "property_type": null,
       "source": "SUUMO",
-      "station": "東急東横線「田園調布」徒歩3分",
-      "title": "当社限定企画 先行にて現地見学会予約受付中",
-      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22306605/",
+      "station": "東急東横線「多摩川」徒歩10分",
+      "title": "◆◆建築条件なし~更地引渡し~◆◆田園調布一丁目アドレス",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22363465/",
       "ward": "大田区"
     },
     {
@@ -18135,6 +18759,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区南千束1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 44800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「洗足池」徒歩5分",
+      "title": "南千束1(洗足池駅) 4億4800万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22360063/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区田園調布4",
       "building_sqm": null,
       "built": null,
@@ -18327,22 +18967,6 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区仲六郷4",
-      "building_sqm": null,
-      "built": "1961-03",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": "2K",
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "京急本線「六郷土手」徒歩4分",
-      "title": "駅まで平坦徒歩4分の立地!機能的な間取りで、仕事も趣味も充実した生活を!",
-      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_20625578/",
-      "ward": "大田区"
-    },
-    {
       "address": "東京都大田区上池台3",
       "building_sqm": null,
       "built": "2010-01",
@@ -18452,6 +19076,22 @@
       "station": "都営浅草線「馬込」徒歩6分",
       "title": "【本日ご見学いただけます!】3路線3駅が利用可能な好立地!",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_21590904/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区東馬込1",
+      "building_sqm": null,
+      "built": "2000-06",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 23.9,
+      "layout": "3LDK",
+      "price_man": null,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "都営浅草線「馬込」徒歩6分",
+      "title": "複数路線利用可能■最寄駅徒歩6分■食洗機■浴室乾燥機■全居室フローリング",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_21594953/",
       "ward": "大田区"
     },
     {
@@ -18599,22 +19239,6 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区田園調布南",
-      "building_sqm": null,
-      "built": "2010-12",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": "2LDK+S(納戸)",
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急多摩川線「沼部」徒歩4分",
-      "title": "田園調布南(沼部駅) 7980万円",
-      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_21970152/",
-      "ward": "大田区"
-    },
-    {
       "address": "東京都大田区南馬込5",
       "building_sqm": null,
       "built": "1989-10",
@@ -18644,6 +19268,22 @@
       "station": "東急大井町線「北千束」徒歩4分",
       "title": "北千束2(北千束駅) 4億4800万円",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22023428/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区東雪谷5",
+      "building_sqm": null,
+      "built": "2012-03",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "4LDK",
+      "price_man": null,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「石川台」徒歩12分",
+      "title": "◆富士山を一望できる「お庭が主役」の家です。◆約25帖の広々LDK!",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22045174/",
       "ward": "大田区"
     },
     {
@@ -18679,6 +19319,22 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区東矢口1",
+      "building_sqm": null,
+      "built": "2006-09",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "3K",
+      "price_man": null,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「蓮沼」徒歩6分",
+      "title": "東矢口1(蓮沼駅) 5980万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22126687/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区中央3",
       "building_sqm": null,
       "built": "2006-04",
@@ -18695,9 +19351,9 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区西蒲田4",
+      "address": "東京都大田区田園調布本町",
       "building_sqm": null,
-      "built": "2009-09",
+      "built": "2017-12",
       "land_right": "所有権",
       "land_right_status": "freehold",
       "land_sqm": null,
@@ -18705,9 +19361,9 @@
       "price_man": null,
       "property_type": null,
       "source": "SUUMO",
-      "station": "JR京浜東北線「蒲田」徒歩12分",
-      "title": "西蒲田4(蒲田駅) 7490万円",
-      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22134201/",
+      "station": "東急池上線「御嶽山」徒歩5分",
+      "title": "田園調布本町(御嶽山駅) 1億1980万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22196507/",
       "ward": "大田区"
     },
     {
@@ -18724,6 +19380,22 @@
       "station": "東急大井町線「大岡山」徒歩7分",
       "title": "南千束3(大岡山駅) 1億280万円",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22200369/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区田園調布本町",
+      "building_sqm": null,
+      "built": "2017-12",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "2LDK",
+      "price_man": null,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「御嶽山」徒歩5分",
+      "title": "2017年10月築の約19.8畳のゆったりとしたLDKが魅力な中古戸建",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22206082/",
       "ward": "大田区"
     },
     {
@@ -18898,8 +19570,24 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "京急本線「雑色」徒歩9分",
-      "title": "【ADCAST限定】最終1区画!間取プラン掲載♪建物込で6340万~!",
+      "title": "【ADCAST限定】最終1区画!間取プラン掲載♪建物込で6240万~!",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_20968501/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区西六郷2-43-1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": null,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "京急本線「雑色」徒歩10分",
+      "title": "京急不動産売主物件♪残り1区画!通風採光良好な角地♪",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21172417/",
       "ward": "大田区"
     },
     {
@@ -18919,7 +19607,7 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区東嶺町",
+      "address": "東京都大田区南馬込4",
       "building_sqm": null,
       "built": null,
       "land_right": "所有権",
@@ -18929,9 +19617,9 @@
       "price_man": null,
       "property_type": null,
       "source": "SUUMO",
-      "station": "東急池上線「久が原」徒歩3分",
-      "title": "東嶺町(久が原駅) 7480万円",
-      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21321659/",
+      "station": "都営浅草線「西馬込」徒歩10分",
+      "title": "【ADCAST】駅10分×土地25坪の2階建可能♪間取りあり!南西角地含む",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21263003/",
       "ward": "大田区"
     },
     {
@@ -18948,6 +19636,22 @@
       "station": "京急本線「雑色」徒歩12分",
       "title": "京急不動産売主につき、仲 手 不 要土地59.57平米(約18.01坪)",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21378095/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区東雪谷5",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": null,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「石川台」徒歩11分",
+      "title": "東雪谷5(石川台駅) 5880万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21410582/",
       "ward": "大田区"
     },
     {
@@ -19015,7 +19719,7 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区田園調布4",
+      "address": "東京都大田区南馬込4",
       "building_sqm": null,
       "built": null,
       "land_right": "所有権",
@@ -19025,9 +19729,25 @@
       "price_man": null,
       "property_type": null,
       "source": "SUUMO",
-      "station": "東急東横線「田園調布」徒歩12分",
-      "title": "■□■ 建築条件なし売地 ■□■お好きなハウスメーカーで建築できます♪",
-      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21681747/",
+      "station": "都営浅草線「西馬込」徒歩9分",
+      "title": "◆都営浅草線「西馬込」駅徒歩9分の立地!◆更地◆建築条件ありません!",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21715085/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区南久が原1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": null,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急池上線「千鳥町」徒歩5分",
+      "title": "南久が原1(千鳥町駅) 1億円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21716906/",
       "ward": "大田区"
     },
     {
@@ -19044,22 +19764,6 @@
       "station": "京急空港線「糀谷」徒歩9分",
       "title": "空港線『糀谷』駅徒歩約9分!南道路!南側道路!建築条件なし!",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21789600/",
-      "ward": "大田区"
-    },
-    {
-      "address": "東京都大田区南馬込1",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "都営浅草線「馬込」徒歩12分",
-      "title": "南馬込1(馬込駅) 5880万円",
-      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21842731/",
       "ward": "大田区"
     },
     {
@@ -19300,22 +20004,6 @@
       "station": "東急池上線「池上」徒歩7分",
       "title": "◆池上駅7分!◆建物面積118m2可能♪LDK20帖×水回り4LDK公開中!",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22332760/",
-      "ward": "大田区"
-    },
-    {
-      "address": "東京都大田区東雪谷5",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急池上線「石川台」徒歩11分",
-      "title": "東雪谷5(石川台駅) 5880万円",
-      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_78434812/",
       "ward": "大田区"
     },
     {
@@ -19719,6 +20407,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区駒場１丁目",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 104.78,
+      "layout": null,
+      "price_man": 21800.0,
+      "property_type": "land",
+      "source": "ADCAST",
+      "station": "駒場東大前駅 徒歩8分",
+      "title": "詳細を見る 詳細",
+      "url": "https://www.ad-cast.info/sch/detail.php?div=016&k_number=20261207p1",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区鷹番３丁目",
       "building_sqm": null,
       "built": null,
@@ -19815,6 +20519,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区中根１丁目",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 78.0,
+      "layout": null,
+      "price_man": 29300.0,
+      "property_type": "land",
+      "source": "ADCAST",
+      "station": "都立大学駅 徒歩1分",
+      "title": "詳細を見る 詳細",
+      "url": "https://www.ad-cast.info/sch/detail.php?div=010&k_number=20260912E",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区三田２丁目",
       "building_sqm": null,
       "built": null,
@@ -19828,22 +20548,6 @@
       "station": "目黒駅 徒歩9分",
       "title": "詳細を見る 詳細",
       "url": "https://www.ad-cast.info/sch/detail.php?div=001&k_number=AMA26072006",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区中根１丁目",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": 78.0,
-      "layout": null,
-      "price_man": 31300.0,
-      "property_type": "land",
-      "source": "ADCAST",
-      "station": "都立大学駅 徒歩1分",
-      "title": "詳細を見る 詳細",
-      "url": "https://www.ad-cast.info/sch/detail.php?div=010&k_number=20260912E",
       "ward": "目黒区"
     },
     {
@@ -19918,7 +20622,7 @@
       "land_right_status": "freehold",
       "land_sqm": 171.12,
       "layout": null,
-      "price_man": 40400.0,
+      "price_man": 39800.0,
       "property_type": "land",
       "source": "ADCAST",
       "station": "自由が丘駅 徒歩7分",
@@ -20007,51 +20711,67 @@
       "ward": "目黒区"
     },
     {
-      "address": "東京都目黒区目黒本町4丁目",
-      "building_sqm": null,
-      "built": null,
+      "address": "東急目黒線 武蔵小山駅 徒歩13分 東京都目黒区目黒本町4丁目 建築年 (築年数) 2020年08月(築7年) 現況 居住中 主要採光面 - 掲載画像23枚",
+      "building_sqm": 67.19,
+      "built": "2020-08",
       "land_right": "所有権",
       "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
+      "land_sqm": 51.5,
+      "layout": "2SLDK",
       "price_man": 8780.0,
       "property_type": null,
       "source": "HOME'S",
-      "station": "東急目黒線 武蔵小山駅 徒歩13分 土地面積/間取り 51.5m2 2SLDK",
-      "title": "目黒区目黒本町4丁目 一戸建て",
+      "station": null,
+      "title": "中古一戸建て 目黒区目黒本町4丁目 一戸建て",
       "url": "https://www.homes.co.jp/kodate/b-1491230002330/",
       "ward": "目黒区"
     },
     {
-      "address": "東京都目黒区目黒本町6丁目",
+      "address": "東急目黒線 西小山駅 徒歩11分 東京都目黒区目黒本町6丁目 建築年 (築年数) 2018年05月(築9年) 現況 居住中 主要採光面 - 掲載画像29枚",
+      "building_sqm": 85.27,
+      "built": "2018-05",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 71.09,
+      "layout": "1LDK",
+      "price_man": 9480.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "中古一戸建て 目黒区目黒本町6丁目 中古戸建",
+      "url": "https://www.homes.co.jp/kodate/b-35007300000253/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区三田2丁目15",
       "building_sqm": null,
       "built": null,
       "land_right": "所有権",
       "land_right_status": "freehold",
       "land_sqm": null,
       "layout": null,
-      "price_man": 9480.0,
-      "property_type": null,
-      "source": "HOME'S",
-      "station": "東急目黒線 西小山駅 徒歩11分 土地面積/間取り 71.09m2 1LDK",
-      "title": "見学予約",
-      "url": "https://www.homes.co.jp/kodate/b-35007300000253/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "JR山手線 目黒駅 徒歩13分 東京都目黒区三田2丁目15 建築年 (築年数) 1999年05月(築28年) 現況 空家 主要採光面 - 掲載画像27枚 6日前 公開 閲覧済",
-      "building_sqm": 42.06,
-      "built": "1999-05",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": 39.42,
-      "layout": "2DK",
       "price_man": 10000.0,
       "property_type": null,
       "source": "HOME'S",
-      "station": null,
+      "station": "JR山手線 目黒駅 徒歩13分 土地面積/間取り 39.42m2 2DK",
       "title": "見学予約",
       "url": "https://www.homes.co.jp/kodate/b-1463790002799/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東急東横線 中目黒駅 徒歩11分 東京都目黒区中目黒4丁目 建築年 (築年数) 1994年01月(築33年) 現況 空家 主要採光面 南 掲載画像26枚",
+      "building_sqm": 81.4,
+      "built": "1994-01",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 45.55,
+      "layout": "3LDK",
+      "price_man": 10980.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "中古一戸建て 目黒区中目黒4丁目 中古戸建",
+      "url": "https://www.homes.co.jp/kodate/b-1243260010075/",
       "ward": "目黒区"
     },
     {
@@ -20071,6 +20791,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "京王井の頭線 駒場東大前駅 徒歩6分 東京都目黒区駒場1丁目2-17 建築年 (築年数) 2003年03月(築24年) 現況 空家 主要採光面 - 掲載画像30枚",
+      "building_sqm": 80.89,
+      "built": "2003-03",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 70.08,
+      "layout": "3LDK",
+      "price_man": 11800.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "中古一戸建て 目黒区駒場1丁目戸建て",
+      "url": "https://www.homes.co.jp/kodate/b-1357690019414/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区中目黒5丁目",
       "building_sqm": null,
       "built": null,
@@ -20084,6 +20820,22 @@
       "station": "東急東横線 祐天寺駅 徒歩12分 土地面積/間取り 70.3m2 2LDK",
       "title": "目黒区中目黒五丁目 中古戸建",
       "url": "https://www.homes.co.jp/kodate/b-76710015645/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "JR山手線 目黒駅 徒歩12分 東京都目黒区三田2丁目 建築年 (築年数) 1999年08月(築28年) 現況 空家 主要採光面 南東 掲載画像17枚 5日前 公開 閲覧済",
+      "building_sqm": 96.29,
+      "built": "1999-08",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 70.36,
+      "layout": "3LDK",
+      "price_man": 12980.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "資料請求",
+      "url": "https://www.homes.co.jp/kodate/b-1244810012677/",
       "ward": "目黒区"
     },
     {
@@ -20103,18 +20855,18 @@
       "ward": "目黒区"
     },
     {
-      "address": "東急田園都市線 駒沢大学駅 徒歩14分 東京都目黒区東が丘1丁目 建築年 (築年数) 2023年08月(築4年) 現況 空家 主要採光面 - 掲載画像30枚",
-      "building_sqm": 82.6,
-      "built": "2023-08",
+      "address": "東京都目黒区東が丘1丁目",
+      "building_sqm": null,
+      "built": null,
       "land_right": "所有権",
       "land_right_status": "freehold",
-      "land_sqm": 70.71,
-      "layout": "1SLDK",
+      "land_sqm": null,
+      "layout": null,
       "price_man": 13480.0,
       "property_type": null,
       "source": "HOME'S",
-      "station": null,
-      "title": "中古一戸建て 目黒区東が丘1丁目 中古戸建",
+      "station": "東急田園都市線 駒沢大学駅 徒歩14分 土地面積/間取り 70.71m2 1SLDK",
+      "title": "目黒区東が丘1丁目 中古戸建",
       "url": "https://www.homes.co.jp/kodate/b-35007350000042/",
       "ward": "目黒区"
     },
@@ -20231,22 +20983,6 @@
       "ward": "目黒区"
     },
     {
-      "address": "東急東横線 祐天寺駅 徒歩8分 東京都目黒区上目黒2丁目 建築年 (築年数) 2006年02月(築21年) 現況 空家 主要採光面 - 掲載画像20枚",
-      "building_sqm": 98.33,
-      "built": "2006-02",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": 106.63,
-      "layout": "3SLDK",
-      "price_man": 14500.0,
-      "property_type": null,
-      "source": "HOME'S",
-      "station": null,
-      "title": "中古一戸建て 目黒区上目黒2丁目 戸建",
-      "url": "https://www.homes.co.jp/kodate/b-35012010000043/",
-      "ward": "目黒区"
-    },
-    {
       "address": "東急東横線 都立大学駅 徒歩7分 東京都目黒区中根1丁目 建築年 (築年数) 2022年05月(築5年) 現況 居住中 主要採光面 西 掲載画像30枚",
       "building_sqm": 84.86,
       "built": "2022-05",
@@ -20260,6 +20996,22 @@
       "station": null,
       "title": "中古一戸建て 都立大学駅7分「こだわりの注文住宅」",
       "url": "https://www.homes.co.jp/kodate/b-1535080000602/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東急東横線 学芸大学駅 徒歩7分 東京都目黒区鷹番1丁目 建築年 (築年数) 2003年03月(築24年) 現況 空家 主要採光面 南 掲載画像18枚 1日前 公開 閲覧済",
+      "building_sqm": 101.14,
+      "built": "2003-03",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 95.11,
+      "layout": "3SLDK",
+      "price_man": 14800.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "中古一戸建て 鷹番一丁目 中古戸建",
+      "url": "https://www.homes.co.jp/kodate/b-1247190000133/",
       "ward": "目黒区"
     },
     {
@@ -20311,6 +21063,54 @@
       "ward": "目黒区"
     },
     {
+      "address": "東急目黒線 不動前駅 徒歩12分 東京都目黒区下目黒4丁目 建築年 (築年数) 1998年01月(築29年) 現況 空家 主要採光面 - 掲載画像13枚 5日前 公開 閲覧済",
+      "building_sqm": 98.98,
+      "built": "1998-01",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 118.2,
+      "layout": "4LDK",
+      "price_man": 15800.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "資料請求",
+      "url": "https://www.homes.co.jp/kodate/b-37263110000037/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東急東横線 都立大学駅 徒歩10分 東京都目黒区大岡山1丁目 建築年 (築年数) 2023年04月(築4年) 現況 居住中 主要採光面 南西 掲載画像22枚",
+      "building_sqm": 135.47,
+      "built": "2023-04",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 76.69,
+      "layout": "3LDK",
+      "price_man": 16980.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "資料請求",
+      "url": "https://www.homes.co.jp/kodate/b-1169130025301/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東急東横線 祐天寺駅 徒歩13分 東京都目黒区中町2丁目 建築年 (築年数) 1996年10月(築31年) 現況 居住中 主要採光面 南西 掲載画像30枚",
+      "building_sqm": 129.56,
+      "built": "1996-10",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 96.0,
+      "layout": "4LDK",
+      "price_man": 17900.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "資料請求",
+      "url": "https://www.homes.co.jp/kodate/b-1421770030110/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東急東横線 都立大学駅 徒歩17分 東京都目黒区東が丘1丁目 建築年 (築年数) 2020年10月(築7年) 現況 居住中 主要採光面 - 掲載画像30枚",
       "building_sqm": 115.19,
       "built": "2020-10",
@@ -20343,6 +21143,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東急目黒線 大岡山駅 徒歩8分 東京都目黒区大岡山1丁目 建築年 (築年数) 2018年06月(築9年) 現況 居住中 主要採光面 - 掲載画像6枚",
+      "building_sqm": 114.68,
+      "built": "2018-06",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 180.49,
+      "layout": "4LDK",
+      "price_man": 19800.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "中古一戸建て 目黒区大岡山1丁目中古戸建",
+      "url": "https://www.homes.co.jp/kodate/b-14300020288/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東急東横線 中目黒駅 徒歩5分 東京都目黒区東山1丁目7-6 建築年 (築年数) 2002年02月(築25年) 現況 空家 主要採光面 南 掲載画像21枚",
       "building_sqm": 104.01,
       "built": "2002-02",
@@ -20356,6 +21172,54 @@
       "station": null,
       "title": "見学予約",
       "url": "https://www.homes.co.jp/kodate/b-1417680000205/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東急目黒線 武蔵小山駅 徒歩13分 東京都目黒区下目黒5丁目 建築年 (築年数) 2017年09月(築10年) 現況 居住中 主要採光面 南東 掲載画像6枚",
+      "building_sqm": 136.75,
+      "built": "2017-09",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 95.3,
+      "layout": "3LDK",
+      "price_man": 22500.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "中古一戸建て 東急目黒線 武蔵小山駅 徒歩13分",
+      "url": "https://www.homes.co.jp/kodate/b-1130750003217/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東急田園都市線 駒沢大学駅 徒歩7分 東京都目黒区東が丘1丁目 建築年 (築年数) 1994年05月(築33年) 現況 居住中 主要採光面 - 掲載画像28枚",
+      "building_sqm": 151.96,
+      "built": "1994-05",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 87.28,
+      "layout": "2SLDK",
+      "price_man": 23800.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "資料請求",
+      "url": "https://www.homes.co.jp/kodate/b-35012280000058/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東急東横線 祐天寺駅 徒歩10分 東京都目黒区中町2丁目 建築年 (築年数) 2014年12月(築13年) 現況 空家 主要採光面 - 掲載画像30枚",
+      "building_sqm": 150.79,
+      "built": "2014-12",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 137.7,
+      "layout": "3LDK",
+      "price_man": 26000.0,
+      "property_type": null,
+      "source": "HOME'S",
+      "station": null,
+      "title": "中古一戸建て 目黒区中町2丁目 戸建",
+      "url": "https://www.homes.co.jp/kodate/b-35012280000059/",
       "ward": "目黒区"
     },
     {
@@ -20404,22 +21268,6 @@
       "station": null,
       "title": "見学予約",
       "url": "https://www.homes.co.jp/kodate/b-1491230002315/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東急東横線 学芸大学駅 徒歩13分 東京都目黒区柿の木坂3丁目 建築年 (築年数) 2024年02月(築3年) 現況 空家 主要採光面 北東 掲載画像15枚",
-      "building_sqm": 211.9,
-      "built": "2024-02",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": 158.8,
-      "layout": "4LDK",
-      "price_man": 62980.0,
-      "property_type": null,
-      "source": "HOME'S",
-      "station": null,
-      "title": "中古一戸建て 目黒区柿の木坂3丁目 中古戸建",
-      "url": "https://www.homes.co.jp/kodate/b-1358090022770/",
       "ward": "目黒区"
     },
     {
@@ -20665,6 +21513,22 @@
     {
       "address": "東京都目黒区下目黒3",
       "building_sqm": null,
+      "built": "2007-10",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "2LDK",
+      "price_man": 6998.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急目黒線「不動前」徒歩9分",
+      "title": "下目黒3(不動前駅) 6998万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22365762/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区下目黒3",
+      "building_sqm": null,
       "built": null,
       "land_right": "所有権",
       "land_right_status": "freehold",
@@ -20708,6 +21572,22 @@
       "station": "東急東横線「都立大学」徒歩11分",
       "title": "八雲2(都立大学駅) 7860万円",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22088374/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区南2",
+      "building_sqm": null,
+      "built": "1987-07",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "4LDK+S(納戸)",
+      "price_man": 8000.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急目黒線「洗足」徒歩15分",
+      "title": "南2(洗足駅) 8000万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22364835/",
       "ward": "目黒区"
     },
     {
@@ -20964,6 +21844,22 @@
       "station": "東急田園都市線「駒沢大学」徒歩12分",
       "title": "QUOカード【5000円分】必ずプレゼント!諸費用欄をご覧下さい",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22320267/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区東が丘1",
+      "building_sqm": null,
+      "built": "2000-05",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "3LDK",
+      "price_man": 8950.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急田園都市線「駒沢大学」徒歩12分",
+      "title": "◆駐車スペースあり◆リノベーション完了済み♪◆南西側道路4m",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22361756/",
       "ward": "目黒区"
     },
     {
@@ -21975,6 +22871,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区中町1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 11794.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「学芸大学」徒歩13分",
+      "title": "中町1(学芸大学駅) 1億1794万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22362322/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区駒場1",
       "building_sqm": null,
       "built": "2003-03",
@@ -22082,7 +22994,7 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "京王井の頭線「神泉」徒歩11分",
-      "title": "【駒場東大前駅徒歩6分】内外装フルリノベ済×ビルトイン車庫付3LDK",
+      "title": "駒場1(神泉駅) 1億1800万円",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22286611/",
       "ward": "目黒区"
     },
@@ -22420,6 +23332,22 @@
       "station": "JR山手線「目黒」徒歩12分",
       "title": "QUOカード【5000円分】必ずプレゼント!諸費用欄をご覧下さい",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22320279/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区柿の木坂2",
+      "building_sqm": null,
+      "built": "2014-01",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "4LDK",
+      "price_man": 12980.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「都立大学」徒歩12分",
+      "title": "陽光に満ちる住空間――柿の木坂の穏やかな街並みに佇む、上質な邸宅",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22364896/",
       "ward": "目黒区"
     },
     {
@@ -23079,6 +24007,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区五本木1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 14000.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「祐天寺」徒歩4分",
+      "title": "【目黒区祐天寺】総額2億円台で叶える150m2の私邸。駅徒歩4分の邸宅地",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22358071/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区緑が丘1",
       "building_sqm": null,
       "built": null,
@@ -23188,6 +24132,22 @@
       "station": "東急東横線「都立大学」徒歩7分",
       "title": "空室の為すぐのご案内が可能です♪自由が丘駅徒歩11分!こだわりの注文住宅♪",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_21729805/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区鷹番1",
+      "building_sqm": null,
+      "built": "2003-03",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 26.0,
+      "layout": "3LDK+S(納戸)",
+      "price_man": 14800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「学芸大学」徒歩7分",
+      "title": "◆◇鷹番アドレスの戸建~LDK約20帖~空を楽しむルーフバルコニーの家◇◆",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22362484/",
       "ward": "目黒区"
     },
     {
@@ -24151,6 +25111,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区上目黒4",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 16600.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「中目黒」徒歩10分",
+      "title": "◆実需でも投資でも♪◆開放感のある角地◆南側道路に面して陽当り良好",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22362066/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区中目黒3",
       "building_sqm": null,
       "built": null,
@@ -24180,6 +25156,22 @@
       "station": "東急目黒線「西小山」徒歩11分",
       "title": "建築条件無しにつき自由設計可能。東急目黒線「西小山」駅徒歩圏内の売地です。",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22077893/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区緑が丘2",
+      "building_sqm": null,
+      "built": "2000-01",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "3LDK",
+      "price_man": 16800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「都立大学」徒歩10分",
+      "title": "緑が丘2(都立大学駅) 1億6800万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_21801756/",
       "ward": "目黒区"
     },
     {
@@ -24663,22 +25655,6 @@
       "ward": "目黒区"
     },
     {
-      "address": "東京都目黒区中町2",
-      "building_sqm": null,
-      "built": "1996-10",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": "4LDK",
-      "price_man": 17900.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急東横線「祐天寺」徒歩13分",
-      "title": "中町2(祐天寺駅) 1億7900万円",
-      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22232907/",
-      "ward": "目黒区"
-    },
-    {
       "address": "東京都目黒区三田1",
       "building_sqm": null,
       "built": "2013-09",
@@ -24708,6 +25684,22 @@
       "station": "JR山手線「恵比寿」徒歩13分",
       "title": "三田1(恵比寿駅) 1億7900万円",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_73966121/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区三田1",
+      "building_sqm": null,
+      "built": "2013-09",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "3LDK",
+      "price_man": 17900.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR山手線「恵比寿」徒歩12分",
+      "title": "仕様の良い「東急ホームズ」施工 室内大変キレイです 建築確認完了済証付き!",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_75413631/",
       "ward": "目黒区"
     },
     {
@@ -24804,6 +25796,22 @@
       "station": "東急東横線「中目黒」徒歩11分",
       "title": "●東山の閑静な住環境に佇む約110m2の邸宅地●建物150m2超プランあり",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22344939/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区下目黒3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 18300.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR山手線「目黒」徒歩10分",
+      "title": "◆価格改定◆「目黒駅」徒歩10分◆坪単価約495万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22361843/",
       "ward": "目黒区"
     },
     {
@@ -25159,6 +26167,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区柿の木坂1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 19800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「都立大学」徒歩6分",
+      "title": "「当社グループ会社売主」柿の木坂の高台に、静謐と品格を纏う邸宅を。",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22365466/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区目黒本町5",
       "building_sqm": null,
       "built": "2017-09",
@@ -25204,6 +26228,22 @@
       "station": "東急東横線「祐天寺」徒歩4分",
       "title": "◆祐天寺駅&中目黒駅まで徒歩圏内!",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21385451/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区緑が丘2",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 19980.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「自由が丘」徒歩8分",
+      "title": "■約37坪のゆとりある敷地!■南向きの平坦地■子育てしやすい住環境",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21865449/",
       "ward": "目黒区"
     },
     {
@@ -25319,6 +26359,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区東が丘2",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 20900.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急田園都市線「駒沢大学」徒歩4分",
+      "title": "QUOカード【5000円分】必ずプレゼント!諸費用欄をご覧下さい",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21859212/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区五本木2",
       "building_sqm": null,
       "built": null,
@@ -25383,6 +26439,54 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区鷹番2",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 21330.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「学芸大学」徒歩4分",
+      "title": "東横線の中心で叶える大空間「学宝エリア」で叶える大型50坪越えプラン",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21862782/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区駒場1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 21800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "京王井の頭線「駒場東大前」徒歩8分",
+      "title": "◆目黒区駒場1丁目×駒場東大前徒歩8分、有効宅地104m2超の建築条件無角地",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22360559/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区目黒3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 21900.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR山手線「目黒」徒歩14分",
+      "title": "◆車庫並列2台以上可 ◆角地 ◆マルエツプチ中目黒四丁目店 徒歩約4分",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22007045/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区目黒3",
       "building_sqm": null,
       "built": null,
@@ -25396,6 +26500,70 @@
       "station": "東京メトロ南北線「目黒」徒歩16分",
       "title": "目黒・中目黒2駅利用♪自由設計が叶う建築条件なし!目黒3丁目の限定売土地",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22028006/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区東山3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 22000.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急田園都市線「池尻大橋」徒歩2分",
+      "title": "東山3(池尻大橋駅) 2億2000万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22175999/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区碑文谷1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 232.32,
+      "layout": null,
+      "price_man": 22000.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急目黒線「西小山」徒歩16分",
+      "title": "碑文谷1(西小山駅) 2億2000万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_77939280/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区碑文谷1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": 231.52,
+      "layout": null,
+      "price_man": 22000.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急目黒線「西小山」徒歩16分",
+      "title": "碑文谷1(西小山駅) 2億2000万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_77940476/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区碑文谷1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 22000.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急目黒線「西小山」徒歩17分",
+      "title": "\\2路線3駅利用可能・70坪以上の用地/",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_77940741/",
       "ward": "目黒区"
     },
     {
@@ -25447,6 +26615,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区緑が丘1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 22800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急大井町線「緑が丘」徒歩7分",
+      "title": "《3駅3路線利用可》開放的な南・西角地◆建築条件なし◆陽当り・通風良好です",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21948830/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区平町2",
       "building_sqm": null,
       "built": null,
@@ -25460,6 +26644,22 @@
       "station": "東急東横線「都立大学」徒歩8分",
       "title": "【初公開】都立大学駅8分×建物面積220m2超×北東6m角地",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22221880/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区平町2",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 22800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「都立大学」徒歩8分",
+      "title": "道路も形も、文句なし。都立大学8分、二方向6m公道のピカピカの角地",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22363720/",
       "ward": "目黒区"
     },
     {
@@ -25512,22 +26712,6 @@
     },
     {
       "address": "東京都目黒区上目黒2",
-      "building_sqm": 119.54,
-      "built": "2016-11",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": "2LDK+S(納戸)",
-      "price_man": 22900.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東京メトロ日比谷線「中目黒」徒歩9分",
-      "title": "2016年11月築 注文住宅、南西・南東の角地に佇む中目黒駅 徒歩9分",
-      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22119925/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区上目黒2",
       "building_sqm": null,
       "built": "2016-11",
       "land_right": "所有権",
@@ -25540,6 +26724,22 @@
       "station": "東急東横線「中目黒」徒歩9分",
       "title": "上目黒2(中目黒駅) 2億2900万円",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22183029/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区五本木2",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 23480.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「祐天寺」徒歩7分",
+      "title": "◆延床面積80坪超可能◆希少な近隣商業エリア◆諸条件相談可能です♪",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22362268/",
       "ward": "目黒区"
     },
     {
@@ -25607,6 +26807,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区自由が丘3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 23800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「自由が丘」徒歩9分",
+      "title": "自由が丘3(自由が丘駅) 2億3800万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22365775/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区下目黒4-577番29の一部、577番42の一部",
       "building_sqm": null,
       "built": null,
@@ -25620,6 +26836,38 @@
       "station": "東急目黒線「不動前」徒歩15分",
       "title": "【積水ハウス】46坪超/4路線利用可/スーパーへ徒歩4分/小学校へ徒歩9分",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21914872/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区自由が丘3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 24200.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「自由が丘」徒歩10分",
+      "title": "自由が丘3(自由が丘駅) 2億4200万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21521013/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区自由が丘3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 24200.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「自由が丘」徒歩11分",
+      "title": "自由が丘3(自由が丘駅) 2億4200万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21543663/",
       "ward": "目黒区"
     },
     {
@@ -25796,6 +27044,22 @@
       "station": "東急東横線「自由が丘」徒歩6分",
       "title": "■自由が丘3丁目アドレスの土地",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22263453/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区自由が丘3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 24800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「自由が丘」徒歩9分",
+      "title": "自由が丘3(自由が丘駅) 2億4800万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22365776/",
       "ward": "目黒区"
     },
     {
@@ -26068,54 +27332,6 @@
       "station": "東急東横線「自由が丘」徒歩7分",
       "title": "◆開放感のある角地◆更地渡し◆建築条件なし◆参考プラン付",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22226396/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区緑が丘2",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 25600.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急東横線「自由が丘」徒歩7分",
-      "title": "◆WALLMATE限定公開◆LDK30帖の参考プラン有◆既存建物利用可",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22351246/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区緑が丘2",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 25600.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急東横線「自由が丘」徒歩7分",
-      "title": "◆6m角地の開放感 大岡山小学校まで6分◆LDK20帖超3LDK",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22351819/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区緑が丘2",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 25600.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急東横線「自由が丘」徒歩7分",
-      "title": "◆WALLMATE限定公開◆碑文谷アドレス×北西角地◆建物プランあり",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22351894/",
       "ward": "目黒区"
     },
     {
@@ -26407,6 +27623,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区東が丘2",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 27900.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急田園都市線「駒沢大学」徒歩4分",
+      "title": "◆ご好評につきパシホ半額キャンペーンやります!◆【整形地・建築条件なし】",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21808888/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区自由が丘3",
       "building_sqm": null,
       "built": null,
@@ -26452,6 +27684,70 @@
       "station": "東急東横線「自由が丘」徒歩14分",
       "title": "自由が丘駅徒歩14分。高台の平坦地に位置する、建築条件なしの開放的な整形地",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22118525/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区自由が丘3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 27900.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「自由が丘」徒歩14分",
+      "title": "◆WALLMATE限定公開◆LDK30帖の参考プラン有◆既存建物利用可",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22351246/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区自由が丘3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 27900.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「自由が丘」徒歩14分",
+      "title": "◆6m角地の開放感 大岡山小学校まで6分◆LDK20帖超3LDK",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22351819/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区自由が丘3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 27900.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「自由が丘」徒歩14分",
+      "title": "◆WALLMATE限定公開◆碑文谷アドレス×北西角地◆建物プランあり",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22351894/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区自由が丘3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 27900.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「自由が丘」徒歩14分",
+      "title": "◆開放感のある角地◆更地渡し◆建築条件なし◆参考プラン付",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22362055/",
       "ward": "目黒区"
     },
     {
@@ -26967,22 +28263,6 @@
       "ward": "目黒区"
     },
     {
-      "address": "東京都目黒区中根1",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 31300.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急東横線「都立大学」徒歩1分",
-      "title": "駅1分の商業地!4階建ての参考プラン有り♪",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21693600/",
-      "ward": "目黒区"
-    },
-    {
       "address": "東京都目黒区碑文谷6",
       "building_sqm": null,
       "built": null,
@@ -27075,6 +28355,22 @@
       "source": "SUUMO",
       "station": "JR山手線「目黒」徒歩18分",
       "title": "目黒4(目黒駅) 3億2500万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22342141/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区目黒4",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 32500.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR山手線「目黒」徒歩18分",
+      "title": "目黒4(目黒駅) 3億2500万円",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_75681296/",
       "ward": "目黒区"
     },
@@ -27124,6 +28420,38 @@
       "station": "東京メトロ日比谷線「中目黒」徒歩5分",
       "title": "◆日比谷線中目黒駅徒歩5分◆店舗付一棟物件◆ルーフバルコニー付き",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_21539494/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区目黒本町2",
+      "building_sqm": null,
+      "built": "2025-07",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "4LDK",
+      "price_man": 33800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「学芸大学」徒歩13分",
+      "title": "目黒本町2(学芸大学駅) 3億3800万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22365917/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区目黒本町2",
+      "building_sqm": null,
+      "built": "2025-07",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "4LDK",
+      "price_man": 33800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「学芸大学」徒歩13分",
+      "title": "目黒本町2(学芸大学駅) 3億3800万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22367481/",
       "ward": "目黒区"
     },
     {
@@ -27367,6 +28695,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区五本木1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 36800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「祐天寺」徒歩6分",
+      "title": "【建築条件無し】駅徒歩5分|120坪超の閑静な邸宅用地",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22365168/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区祐天寺1",
       "building_sqm": null,
       "built": null,
@@ -27380,6 +28724,22 @@
       "station": "東急東横線「祐天寺」徒歩8分",
       "title": "祐天寺1(祐天寺駅) 3億7000万円",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22308302/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区祐天寺1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 37000.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「祐天寺」徒歩8分",
+      "title": "祐天寺1(祐天寺駅) 3億7000万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22342303/",
       "ward": "目黒区"
     },
     {
@@ -27671,6 +29031,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区東山1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 39000.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「中目黒」徒歩10分",
+      "title": "東山1(中目黒駅) 3億9000万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22342255/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区青葉台3",
       "building_sqm": null,
       "built": "2005-01",
@@ -27735,19 +29111,35 @@
       "ward": "目黒区"
     },
     {
-      "address": "東京都目黒区自由が丘2",
+      "address": "東京都目黒区柿の木坂3",
       "building_sqm": null,
-      "built": null,
+      "built": "2025-12",
       "land_right": "所有権",
       "land_right_status": "freehold",
       "land_sqm": null,
-      "layout": null,
-      "price_man": 40400.0,
+      "layout": "3LDK",
+      "price_man": 39980.0,
       "property_type": null,
       "source": "SUUMO",
-      "station": "東急東横線「自由が丘」徒歩7分",
-      "title": "自由が丘の高台&角地!!約6M公道×約10M間口のロケーションです♪",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_20205056/",
+      "station": "東急東横線「学芸大学」徒歩14分",
+      "title": "◆「非日常」を纏う。此処に寛ぐ時に価値を齎し、貴方の哲学を肯定する座",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22361695/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区八雲5",
+      "building_sqm": null,
+      "built": "2025-03",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "3LDK",
+      "price_man": 42500.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急田園都市線「駒沢大学」徒歩15分",
+      "title": "八雲5(駒沢大学駅) 4億2500万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22342163/",
       "ward": "目黒区"
     },
     {
@@ -28034,7 +29426,7 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "東急田園都市線「駒沢大学」徒歩4分",
-      "title": "QUOカード【5000円分】必ずプレゼント!諸費用欄をご覧下さい",
+      "title": "◆公道8.0m ◆車庫並列3台可能 ◆マルエツ真中店徒歩約5分",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22320278/",
       "ward": "目黒区"
     },
@@ -28391,6 +29783,38 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区駒場4",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 64800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "京王井の頭線「駒場東大前」徒歩9分",
+      "title": "駒場4(駒場東大前駅) 6億4800万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22342263/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区駒場4",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 64800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "小田急線「代々木上原」徒歩12分",
+      "title": "◆建築条件なし◆お好きなハウスメーカーで建築可◆生活利便性の高い立地",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22361881/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区中目黒3",
       "building_sqm": null,
       "built": "2006-09",
@@ -28436,22 +29860,6 @@
       "station": "JR山手線「目黒」徒歩21分",
       "title": "下目黒6(目黒駅) 7億2000万円",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_78854931/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区中根2",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 73800.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急東横線「都立大学」徒歩6分",
-      "title": "■洗練された上質な空間Luxsisシリーズ■",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22209399/",
       "ward": "目黒区"
     },
     {
@@ -28532,6 +29940,22 @@
       "station": "東急東横線「都立大学」徒歩6分",
       "title": "【「都立大学」徒歩6分、130坪以上の大型地、道路幅員・間口広々】◆東横線沿",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22272167/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区中根2",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": 73800.0,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「都立大学」徒歩6分",
+      "title": "中根2(都立大学駅) 7億3800万円",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22283297/",
       "ward": "目黒区"
     },
     {
@@ -28791,22 +30215,6 @@
       "ward": "目黒区"
     },
     {
-      "address": "東京都目黒区緑が丘2",
-      "building_sqm": null,
-      "built": "2000-01",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": "3LDK",
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急東横線「都立大学」徒歩10分",
-      "title": "緑が丘2(都立大学駅) 1億6800万円",
-      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_21801756/",
-      "ward": "目黒区"
-    },
-    {
       "address": "東京都目黒区中町2",
       "building_sqm": 120.0,
       "built": "1996-10",
@@ -28935,6 +30343,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区中町2",
+      "building_sqm": null,
+      "built": "1996-10",
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": "4LDK",
+      "price_man": null,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「祐天寺」徒歩13分",
+      "title": "中町2(祐天寺駅) 1億5900万円",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22232907/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区目黒本町2",
       "building_sqm": null,
       "built": "2025-08",
@@ -28964,6 +30388,22 @@
       "station": "東急東横線「祐天寺」徒歩2分",
       "title": "QUOカード【5000円分】必ずプレゼント!諸費用欄をご覧下さい",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22320386/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区自由が丘2",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": null,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「自由が丘」徒歩7分",
+      "title": "自由が丘の高台&角地!!約6M公道×約10M間口のロケーションです♪",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_20205056/",
       "ward": "目黒区"
     },
     {
@@ -29015,7 +30455,7 @@
       "ward": "目黒区"
     },
     {
-      "address": "東京都目黒区東が丘1",
+      "address": "東京都目黒区祐天寺2",
       "building_sqm": null,
       "built": null,
       "land_right": "所有権",
@@ -29025,13 +30465,13 @@
       "price_man": null,
       "property_type": null,
       "source": "SUUMO",
-      "station": "東急田園都市線「駒沢大学」徒歩10分",
+      "station": "東急東横線「祐天寺」徒歩3分",
       "title": "【売主直販】祐天寺駅徒歩2分/都心を享受し邸宅街の静穏に暮らす",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21366094/",
       "ward": "目黒区"
     },
     {
-      "address": "東京都目黒区東が丘1",
+      "address": "東京都目黒区祐天寺2",
       "building_sqm": null,
       "built": null,
       "land_right": "所有権",
@@ -29041,7 +30481,7 @@
       "price_man": null,
       "property_type": null,
       "source": "SUUMO",
-      "station": "東急田園都市線「駒沢大学」徒歩10分",
+      "station": "東急東横線「祐天寺」徒歩3分",
       "title": "【売主直販】祐天寺駅徒歩2分/都心を享受し邸宅街の静穏に暮らす",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21372416/",
       "ward": "目黒区"
@@ -29060,38 +30500,6 @@
       "station": "東急東横線「祐天寺」徒歩3分",
       "title": "【売主直販】祐天寺駅徒歩2分/都心を享受し邸宅街の静穏に暮らす",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21372721/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区東が丘1",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急田園都市線「駒沢大学」徒歩10分",
-      "title": "自由が丘3(自由が丘駅) 2億4200万円",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21521013/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区東が丘1",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急田園都市線「駒沢大学」徒歩10分",
-      "title": "自由が丘3(自由が丘駅) 2億4200万円",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21543663/",
       "ward": "目黒区"
     },
     {
@@ -29127,6 +30535,22 @@
       "ward": "目黒区"
     },
     {
+      "address": "東京都目黒区中根1",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": null,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「都立大学」徒歩1分",
+      "title": "駅1分の商業地!4階建ての参考プラン有り♪",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21693600/",
+      "ward": "目黒区"
+    },
+    {
       "address": "東京都目黒区東が丘1",
       "building_sqm": null,
       "built": null,
@@ -29156,54 +30580,6 @@
       "station": "東急東横線「祐天寺」徒歩2分",
       "title": "ー 建築条件無売地×近商エリア ー東南角地、祐天寺駅3分、建物プラン有!",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21849416/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区東が丘1",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急田園都市線「駒沢大学」徒歩10分",
-      "title": "QUOカード【5000円分】必ずプレゼント!諸費用欄をご覧下さい",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21859212/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区東が丘1",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急田園都市線「駒沢大学」徒歩10分",
-      "title": "東横線の中心で叶える大空間「学宝エリア」で叶える大型50坪越えプラン",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21862782/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区緑が丘2",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急東横線「自由が丘」徒歩8分",
-      "title": "■約37坪のゆとりある敷地!■南向きの平坦地■子育てしやすい住環境",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21865449/",
       "ward": "目黒区"
     },
     {
@@ -29271,22 +30647,6 @@
       "ward": "目黒区"
     },
     {
-      "address": "東京都目黒区東が丘1",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急田園都市線「駒沢大学」徒歩10分",
-      "title": "《3駅3路線利用可》開放的な南・西角地◆建築条件なし◆陽当り・通風良好です",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21948830/",
-      "ward": "目黒区"
-    },
-    {
       "address": "東京都目黒区祐天寺2",
       "building_sqm": null,
       "built": null,
@@ -29300,22 +30660,6 @@
       "station": "東急東横線「祐天寺」徒歩2分",
       "title": "駅徒歩2分♪南東角地含む全2区画♪",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21968100/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区東が丘1",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急田園都市線「駒沢大学」徒歩10分",
-      "title": "◆車庫並列2台以上可 ◆角地 ◆マルエツプチ中目黒四丁目店 徒歩約4分",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22007045/",
       "ward": "目黒区"
     },
     {
@@ -29447,22 +30791,6 @@
       "ward": "目黒区"
     },
     {
-      "address": "東京都目黒区東が丘1",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急田園都市線「駒沢大学」徒歩10分",
-      "title": "東山3(池尻大橋駅) 2億2000万円",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22175999/",
-      "ward": "目黒区"
-    },
-    {
       "address": "東京都目黒区碑文谷6",
       "building_sqm": null,
       "built": null,
@@ -29476,6 +30804,22 @@
       "station": "東急東横線「学芸大学」徒歩5分",
       "title": "碑文谷6(学芸大学駅) 2億9800万円",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22205760/",
+      "ward": "目黒区"
+    },
+    {
+      "address": "東京都目黒区三田2",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": null,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "JR山手線「恵比寿」徒歩11分",
+      "title": "■洗練された上質な空間Luxsisシリーズ■",
+      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22209399/",
       "ward": "目黒区"
     },
     {
@@ -29511,7 +30855,7 @@
       "ward": "目黒区"
     },
     {
-      "address": "東京都目黒区東が丘1",
+      "address": "東京都目黒区自由が丘3-13-11",
       "building_sqm": null,
       "built": null,
       "land_right": "所有権",
@@ -29521,7 +30865,7 @@
       "price_man": null,
       "property_type": null,
       "source": "SUUMO",
-      "station": "東急田園都市線「駒沢大学」徒歩10分",
+      "station": "東急東横線「自由が丘」徒歩9分",
       "title": "「自由が丘」駅徒歩9分 2区画販売地建築条件なし、フリープラン検討可能",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22237513/",
       "ward": "目黒区"
@@ -29589,55 +30933,7 @@
       "title": "弊社売主のため、安心してお取引いただけます。",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22312658/",
       "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区東が丘1",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急田園都市線「駒沢大学」徒歩10分",
-      "title": "碑文谷1(西小山駅) 2億2000万円",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_77939280/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区東が丘1",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急田園都市線「駒沢大学」徒歩10分",
-      "title": "碑文谷1(西小山駅) 2億2000万円",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_77940476/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東京都目黒区東が丘1",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": null,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急田園都市線「駒沢大学」徒歩10分",
-      "title": "\\2路線3駅利用可能・70坪以上の用地/",
-      "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_77940741/",
-      "ward": "目黒区"
     }
   ],
-  "observed_at": "2026-12-06T18:46:39+00:00"
+  "observed_at": "2026-12-08T00:02:46+00:00"
 }

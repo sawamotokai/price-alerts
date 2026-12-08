@@ -1,13 +1,13 @@
 {
   "coverage": true,
-  "listing_ended_candidate_count": 0,
-  "new_count": 0,
-  "observed_at": "2026-12-06T18:46:39+00:00",
-  "price_changed_count": 0,
+  "listing_ended_candidate_count": 1,
+  "new_count": 1,
+  "observed_at": "2026-12-08T00:02:46+00:00",
+  "price_changed_count": 6,
   "record_count": 155,
   "supplemental": {
     "added_count": 0,
-    "observed_at": "2026-12-06T18:47:18+00:00",
+    "observed_at": "2026-12-08T00:03:34+00:00",
     "record_count": 155,
     "sanno1_urls": [],
     "success": true,
@@ -40,7 +40,7 @@
           6,
           7
         ],
-        "parsed_count": 63,
+        "parsed_count": 62,
         "success": true
       },
       "目黒区": {
@@ -54,7 +54,7 @@
           4,
           5
         ],
-        "parsed_count": 43,
+        "parsed_count": 44,
         "success": true
       }
     }
@@ -77,7 +77,7 @@
     },
     "大田区": {
       "errors": [],
-      "expected_count": 63,
+      "expected_count": 62,
       "page_cap_reached": false,
       "pages_expected": 7,
       "pages_fetched": [
@@ -89,12 +89,12 @@
         6,
         7
       ],
-      "parsed_count": 63,
+      "parsed_count": 62,
       "success": true
     },
     "目黒区": {
       "errors": [],
-      "expected_count": 43,
+      "expected_count": 44,
       "page_cap_reached": false,
       "pages_expected": 5,
       "pages_fetched": [
@@ -104,7 +104,7 @@
         4,
         5
       ],
-      "parsed_count": 43,
+      "parsed_count": 44,
       "success": true
     }
   }
