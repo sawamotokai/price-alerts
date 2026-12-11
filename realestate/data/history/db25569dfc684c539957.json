@@ -1,6 +1,6 @@
 {
   "id": "db25569dfc684c539957",
-  "property_id": "04ba6cb863450b29bc2e",
+  "property_id": "listing:db25569dfc684c539957",
   "series": {
     "SUUMO": [
       {
@@ -14,8 +14,12 @@
       {
         "date": "2026-12-10",
         "price_man": 18980.0
+      },
+      {
+        "date": "2026-12-11",
+        "price_man": 18400.0
       }
     ]
   },
-  "updated_at": "2026-12-10T01:06:26+00:00"
+  "updated_at": "2026-12-11T03:30:32+00:00"
 }
