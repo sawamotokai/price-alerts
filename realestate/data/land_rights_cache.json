@@ -18286,6 +18286,17 @@
       "label": "所有権",
       "status": "freehold"
     },
+    "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22371216/": {
+      "attempts": 1,
+      "checked_at": "2026-12-16T19:59:40.983268+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 構造・工法 ヒント 木造2階建",
+      "final_url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22371216/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
     "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22371526/": {
       "attempts": 1,
       "checked_at": "2026-12-08T22:01:27.177965+00:00",
@@ -64162,6 +64173,17 @@
       "label": "所有権",
       "status": "freehold"
     },
+    "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22121007/": {
+      "attempts": 1,
+      "checked_at": "2026-12-16T19:59:40.980773+00:00",
+      "classifier_version": 4,
+      "error": null,
+      "evidence": "土地の権利形態 ヒント 所有権 建築条件 ヒント -",
+      "final_url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22121007/",
+      "http_status": 200,
+      "label": "所有権",
+      "status": "freehold"
+    },
     "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22121063/": {
       "attempts": 1,
       "checked_at": "2026-11-07T16:29:39.540961+00:00",
@@ -70125,7 +70147,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1169130025315/": {
       "attempts": 3,
-      "checked_at": "2026-12-14T01:58:49.885788+00:00",
+      "checked_at": "2026-12-16T19:59:45.587331+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -70961,7 +70983,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1244810012663/": {
       "attempts": 3,
-      "checked_at": "2026-12-03T12:40:56.209113+00:00",
+      "checked_at": "2026-12-16T19:59:45.585122+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -71236,7 +71258,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1282360005734/": {
       "attempts": 3,
-      "checked_at": "2026-11-27T19:33:28.880156+00:00",
+      "checked_at": "2026-12-16T19:59:45.585541+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -71246,15 +71268,15 @@
       "status": "unknown"
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1282360005776/": {
-      "attempts": 2,
-      "checked_at": "2026-11-10T17:58:41.340183+00:00",
+      "attempts": 3,
+      "checked_at": "2026-12-16T19:59:40.979424+00:00",
       "classifier_version": 4,
-      "error": null,
-      "evidence": "土地権利 所有権",
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
       "final_url": "https://www.homes.co.jp/kodate/b-1282360005776/",
-      "http_status": 200,
-      "label": "所有権",
-      "status": "freehold"
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1282360005830/": {
       "attempts": 3,
@@ -72787,7 +72809,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1417040006771/": {
       "attempts": 3,
-      "checked_at": "2026-12-13T02:05:04.307083+00:00",
+      "checked_at": "2026-12-16T19:59:42.669247+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -75009,7 +75031,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-1562580000018/": {
       "attempts": 3,
-      "checked_at": "2026-12-12T03:32:19.555020+00:00",
+      "checked_at": "2026-12-16T19:59:40.982640+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -75372,7 +75394,7 @@
     },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-35006240000123/": {
       "attempts": 3,
-      "checked_at": "2026-12-14T01:58:42.348004+00:00",
+      "checked_at": "2026-12-16T19:59:45.585973+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -77020,6 +77042,17 @@
       "label": null,
       "status": "unknown"
     },
+    "https://www.homes.co.jp/inquire/bukken/kodate/b-76710015753/": {
+      "attempts": 3,
+      "checked_at": "2026-12-16T19:59:40.982188+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-76710015753/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
     "https://www.homes.co.jp/inquire/bukken/kodate/b-76710015796/": {
       "attempts": 3,
       "checked_at": "2026-12-16T04:50:20.978347+00:00",
@@ -77027,6 +77060,17 @@
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
       "final_url": "https://www.homes.co.jp/kodate/b-76710015796/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
+    "https://www.homes.co.jp/inquire/bukken/kodate/b-76710016015/": {
+      "attempts": 3,
+      "checked_at": "2026-12-16T19:59:40.979086+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-76710016015/",
       "http_status": 202,
       "label": null,
       "status": "unknown"
@@ -78056,7 +78100,7 @@
     },
     "https://www.homes.co.jp/inquire/visit/input/kodate/b-1417040006771/": {
       "attempts": 3,
-      "checked_at": "2026-12-13T02:04:58.256574+00:00",
+      "checked_at": "2026-12-16T19:59:45.583895+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -79365,7 +79409,7 @@
     },
     "https://www.homes.co.jp/inquire/visit/input/kodate/b-35006240000123/": {
       "attempts": 3,
-      "checked_at": "2026-12-14T01:59:00.525493+00:00",
+      "checked_at": "2026-12-16T19:59:40.983709+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -81829,7 +81873,7 @@
     },
     "https://www.homes.co.jp/kodate/b-1282360005776/": {
       "attempts": 3,
-      "checked_at": "2026-12-02T08:04:34.694849+00:00",
+      "checked_at": "2026-12-16T19:59:45.587831+00:00",
       "classifier_version": 4,
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
@@ -88328,6 +88372,17 @@
       "label": null,
       "status": "unknown"
     },
+    "https://www.homes.co.jp/kodate/b-76710015753/": {
+      "attempts": 3,
+      "checked_at": "2026-12-16T19:59:40.979726+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-76710015753/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
     "https://www.homes.co.jp/kodate/b-76710015796/": {
       "attempts": 3,
       "checked_at": "2026-12-16T04:49:56.803096+00:00",
@@ -88335,6 +88390,17 @@
       "error": "HTTP 202: property-right-label-not-found",
       "evidence": "property-right-label-not-found",
       "final_url": "https://www.homes.co.jp/kodate/b-76710015796/",
+      "http_status": 202,
+      "label": null,
+      "status": "unknown"
+    },
+    "https://www.homes.co.jp/kodate/b-76710016015/": {
+      "attempts": 3,
+      "checked_at": "2026-12-16T19:59:42.650146+00:00",
+      "classifier_version": 4,
+      "error": "HTTP 202: property-right-label-not-found",
+      "evidence": "property-right-label-not-found",
+      "final_url": "https://www.homes.co.jp/kodate/b-76710016015/",
       "http_status": 202,
       "label": null,
       "status": "unknown"
@@ -88450,5 +88516,5 @@
       "status": "unknown"
     }
   },
-  "updated_at": "2026-12-16T04:50:26.197033+00:00"
+  "updated_at": "2026-12-16T19:59:50.949977+00:00"
 }
