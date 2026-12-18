@@ -1,17 +1,17 @@
 {
   "coverage": true,
   "listing_ended_candidate_count": 3,
-  "new_count": 3,
-  "observed_at": "2026-12-17T16:36:02+00:00",
-  "price_changed_count": 1,
-  "record_count": 154,
+  "new_count": 0,
+  "observed_at": "2026-12-18T16:17:38+00:00",
+  "price_changed_count": 3,
+  "record_count": 151,
   "supplemental": {
     "added_count": 0,
-    "observed_at": "2026-12-17T16:36:43+00:00",
-    "record_count": 154,
+    "observed_at": "2026-12-18T16:18:18+00:00",
+    "record_count": 151,
     "sanno1_urls": [],
     "success": true,
-    "updated_count": 154,
+    "updated_count": 151,
     "wards": {
       "品川区": {
         "errors": [],
@@ -24,7 +24,7 @@
           4,
           5
         ],
-        "parsed_count": 49,
+        "parsed_count": 46,
         "success": true
       },
       "大田区": {
@@ -61,7 +61,7 @@
   "wards": {
     "品川区": {
       "errors": [],
-      "expected_count": 49,
+      "expected_count": 46,
       "page_cap_reached": false,
       "pages_expected": 5,
       "pages_fetched": [
@@ -71,7 +71,7 @@
         4,
         5
       ],
-      "parsed_count": 49,
+      "parsed_count": 46,
       "success": true
     },
     "大田区": {
