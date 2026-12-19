@@ -1,17 +1,19 @@
 {
   "coverage": true,
-  "listing_ended_candidate_count": 3,
-  "new_count": 0,
-  "observed_at": "2026-12-18T16:17:38+00:00",
-  "price_changed_count": 3,
-  "record_count": 151,
+  "listing_ended_candidate_count": 0,
+  "new_count": 2,
+  "observed_at": "2026-12-19T15:31:43+00:00",
+  "price_changed_count": 1,
+  "record_count": 153,
   "supplemental": {
     "added_count": 0,
-    "observed_at": "2026-12-18T16:18:18+00:00",
-    "record_count": 151,
-    "sanno1_urls": [],
+    "observed_at": "2026-12-19T15:32:23+00:00",
+    "record_count": 153,
+    "sanno1_urls": [
+      "https://www.ad-cast.info/sch/detail.php?div=015&k_number=s137261219a"
+    ],
     "success": true,
-    "updated_count": 151,
+    "updated_count": 153,
     "wards": {
       "品川区": {
         "errors": [],
@@ -40,7 +42,7 @@
           6,
           7
         ],
-        "parsed_count": 65,
+        "parsed_count": 67,
         "success": true
       },
       "目黒区": {
@@ -76,7 +78,7 @@
     },
     "大田区": {
       "errors": [],
-      "expected_count": 65,
+      "expected_count": 67,
       "page_cap_reached": false,
       "pages_expected": 7,
       "pages_fetched": [
@@ -88,7 +90,7 @@
         6,
         7
       ],
-      "parsed_count": 65,
+      "parsed_count": 67,
       "success": true
     },
     "目黒区": {
