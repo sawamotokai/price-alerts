@@ -1,19 +1,19 @@
 {
   "coverage": true,
-  "listing_ended_candidate_count": 2,
-  "new_count": 1,
-  "observed_at": "2026-12-21T19:52:12+00:00",
-  "price_changed_count": 9,
-  "record_count": 150,
+  "listing_ended_candidate_count": 1,
+  "new_count": 0,
+  "observed_at": "2026-12-22T17:36:38+00:00",
+  "price_changed_count": 0,
+  "record_count": 149,
   "supplemental": {
     "added_count": 0,
-    "observed_at": "2026-12-21T19:52:50+00:00",
-    "record_count": 150,
+    "observed_at": "2026-12-22T17:37:17+00:00",
+    "record_count": 149,
     "sanno1_urls": [
       "https://www.ad-cast.info/sch/detail.php?div=015&k_number=s137261219a"
     ],
     "success": true,
-    "updated_count": 150,
+    "updated_count": 149,
     "wards": {
       "品川区": {
         "errors": [],
@@ -26,7 +26,7 @@
           4,
           5
         ],
-        "parsed_count": 46,
+        "parsed_count": 45,
         "success": true
       },
       "大田区": {
@@ -63,7 +63,7 @@
   "wards": {
     "品川区": {
       "errors": [],
-      "expected_count": 46,
+      "expected_count": 45,
       "page_cap_reached": false,
       "pages_expected": 5,
       "pages_fetched": [
@@ -73,7 +73,7 @@
         4,
         5
       ],
-      "parsed_count": 46,
+      "parsed_count": 45,
       "success": true
     },
     "大田区": {
