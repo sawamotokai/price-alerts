@@ -1,35 +1,35 @@
 {
   "active_verified_freehold_by_source": {
-    "ADCAST": 149,
-    "HOME'S": 38,
-    "SUUMO": 1762,
+    "ADCAST": 148,
+    "HOME'S": 41,
+    "SUUMO": 1756,
     "fudousan.or.jp": 0
   },
-  "active_verified_freehold_count": 1949,
+  "active_verified_freehold_count": 1945,
   "canonicalization": {
-    "canonical_listing_count": 7231,
+    "canonical_listing_count": 7234,
     "canonicalized_group_count": 163,
-    "embedded_multi_day_count": 4902,
-    "history_documents_loaded": 6958,
-    "input_listing_count": 7433,
-    "merged_duplicate_count": 202
+    "embedded_multi_day_count": 4912,
+    "history_documents_loaded": 7060,
+    "input_listing_count": 7437,
+    "merged_duplicate_count": 203
   },
-  "generated_at": "2026-12-21T19:55:40+00:00",
+  "generated_at": "2026-12-22T17:46:14+00:00",
   "history_repair": {
-    "ambiguous_property_matches_skipped": 2163,
-    "direct_listing_matches": 6368,
+    "ambiguous_property_matches_skipped": 2167,
+    "direct_listing_matches": 6371,
     "ledger_files": 5,
-    "ledger_rows": 222847,
-    "maximum_daily_point_count": 133,
-    "records_with_two_or_more_daily_points": 6839,
-    "repaired_at": "2026-12-21T19:55:40+00:00",
-    "repaired_record_count": 1854,
-    "unambiguous_property_matches": 505,
-    "valid_ledger_rows": 222847
+    "ledger_rows": 224854,
+    "maximum_daily_point_count": 134,
+    "records_with_two_or_more_daily_points": 6847,
+    "repaired_at": "2026-12-22T17:46:14+00:00",
+    "repaired_record_count": 1933,
+    "unambiguous_property_matches": 503,
+    "valid_ledger_rows": 224854
   },
-  "maximum_daily_point_count": 133,
-  "observed_at": "2026-12-21T19:52:12+00:00",
-  "records_with_two_or_more_daily_points": 6839,
+  "maximum_daily_point_count": 134,
+  "observed_at": "2026-12-22T17:36:38+00:00",
+  "records_with_two_or_more_daily_points": 6847,
   "samples": [
     {
       "dates": [
@@ -156,11 +156,12 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "listing_id": "00176450af30a24406ee",
       "matched_by_property": true,
-      "point_count": 124,
+      "point_count": 125,
       "source": "SUUMO",
       "title": "【中目黒徒歩10分、80坪以上、南東道路】◆5LDK+庭+シャッター車庫◆目黒川",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22276451/"
@@ -292,11 +293,12 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "listing_id": "0077ca1f3d2dd642c1c5",
       "matched_by_property": false,
-      "point_count": 126,
+      "point_count": 127,
       "source": "ADCAST",
       "title": "詳細を見る 詳細",
       "url": "https://www.ad-cast.info/sch/detail.php?div=010&k_number=19720251225A"
@@ -427,11 +429,12 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "listing_id": "00efcacc0a44b98ff4b4",
       "matched_by_property": false,
-      "point_count": 125,
+      "point_count": 126,
       "source": "SUUMO",
       "title": "【住友不動産の分譲宅地】シティガーデン八雲",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21039826/"
@@ -444,11 +447,12 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "listing_id": "00f85e8665786f2639cd",
       "matched_by_property": false,
-      "point_count": 7,
+      "point_count": 8,
       "source": "ADCAST",
       "title": "詳細を見る 詳細",
       "url": "https://www.ad-cast.info/sch/detail.php?div=005&k_number=20261213z"
@@ -567,11 +571,12 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "listing_id": "01abd93f9496a6d4231c",
       "matched_by_property": true,
-      "point_count": 113,
+      "point_count": 114,
       "source": "SUUMO",
       "title": "平塚2(戸越銀座駅) 9500万円",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_shinagawa/nc_21602342/"
@@ -582,11 +587,12 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "listing_id": "01b36f1d183b63016a6f",
       "matched_by_property": false,
-      "point_count": 5,
+      "point_count": 6,
       "source": "SUUMO",
       "title": "◆提携金利1.145%で融資可能◆建物181m2大型4LDK建物プラン有り",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22435633/"
@@ -605,11 +611,12 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "listing_id": "01b8e8da41f0744eac59",
       "matched_by_property": false,
-      "point_count": 13,
+      "point_count": 14,
       "source": "SUUMO",
       "title": "目黒本町2(学芸大学駅) 3億3800万円",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22367481/"
@@ -623,11 +630,12 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "listing_id": "01f7452297880e38fdc9",
       "matched_by_property": false,
-      "point_count": 8,
+      "point_count": 9,
       "source": "SUUMO",
       "title": "☆緑豊かな四季を感じられる邸宅街 南西側・北東側の両面道路に面した整形地☆",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22414039/"
@@ -681,11 +689,12 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "listing_id": "02145d7a60b2db707061",
       "matched_by_property": false,
-      "point_count": 48,
+      "point_count": 49,
       "source": "SUUMO",
       "title": "■約37坪のゆとりある敷地!■南向きの平坦地■子育てしやすい住環境",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_21865449/"
@@ -710,11 +719,12 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "listing_id": "02705c7c65ce47f1358c",
       "matched_by_property": false,
-      "point_count": 19,
+      "point_count": 20,
       "source": "ADCAST",
       "title": "詳細を見る 詳細",
       "url": "https://www.ad-cast.info/sch/detail.php?div=010&k_number=20261130B"
@@ -752,11 +762,12 @@
         "2026-12-13",
         "2026-12-14",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "listing_id": "029c1e9f80e2cf341cba",
       "matched_by_property": false,
-      "point_count": 32,
+      "point_count": 33,
       "source": "SUUMO",
       "title": "【3階建て×駅徒歩10分圏内】林試の森公園近くに佇む中古戸建",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_meguro/nc_22184482/"
@@ -772,11 +783,12 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "listing_id": "035f6456c585fa11583e",
       "matched_by_property": false,
-      "point_count": 10,
+      "point_count": 11,
       "source": "SUUMO",
       "title": "南3(都立大学駅) 1億4800万円",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22401540/"
@@ -959,11 +971,12 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "listing_id": "03e5b1bc7584e2ff1699",
       "matched_by_property": false,
-      "point_count": 46,
+      "point_count": 47,
       "source": "SUUMO",
       "title": "緑が丘2(自由が丘駅) 4億6000万円",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22117286/"
@@ -1000,11 +1013,12 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "listing_id": "0410907099b846d7ff1e",
       "matched_by_property": false,
-      "point_count": 31,
+      "point_count": 32,
       "source": "SUUMO",
       "title": "豊町6(中延駅) 6500万円",
       "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22238284/"
@@ -1041,11 +1055,12 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "listing_id": "04655d28bf45d3650a73",
       "matched_by_property": false,
-      "point_count": 31,
+      "point_count": 32,
       "source": "SUUMO",
       "title": "間口約9.7Mとワイドスパンの住宅地",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22242249/"
@@ -1096,11 +1111,12 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "listing_id": "046bd83b0a685050f1f8",
       "matched_by_property": false,
-      "point_count": 45,
+      "point_count": 46,
       "source": "SUUMO",
       "title": "■ 南側間口約8.1mで開放感あり!並列駐車2台可能なプランも描ける売地",
       "url": "https://suumo.jp/tochi/tokyo/sc_shinagawa/nc_22125275/"
@@ -1168,11 +1184,12 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "listing_id": "061ad8de6b78b58ac86e",
       "matched_by_property": false,
-      "point_count": 62,
+      "point_count": 63,
       "source": "ADCAST",
       "title": "詳細を見る 詳細",
       "url": "https://www.ad-cast.info/sch/detail.php?div=001&k_number=AMA16101802"
@@ -1226,11 +1243,12 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "listing_id": "063e604256c5b4e9ae4f",
       "matched_by_property": false,
-      "point_count": 48,
+      "point_count": 49,
       "source": "ADCAST",
       "title": "詳細を見る 詳細",
       "url": "https://www.ad-cast.info/sch/detail.php?div=001&k_number=AMA26091303"
@@ -1280,11 +1298,12 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "listing_id": "06a2d612314cf7f00734",
       "matched_by_property": false,
-      "point_count": 44,
+      "point_count": 45,
       "source": "SUUMO",
       "title": "東が丘1(駒沢大学駅) 3億9800万円",
       "url": "https://suumo.jp/tochi/tokyo/sc_meguro/nc_22148902/"
