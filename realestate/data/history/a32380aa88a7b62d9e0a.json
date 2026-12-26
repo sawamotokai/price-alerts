@@ -1,6 +1,6 @@
 {
   "id": "a32380aa88a7b62d9e0a",
-  "property_id": "c7c71ff4c9d818038e3e",
+  "property_id": "09b4db6e2d9a455c66b4",
   "series": {
     "SUUMO": [
       {
@@ -78,8 +78,16 @@
       {
         "date": "2026-12-24",
         "price_man": 23000.0
+      },
+      {
+        "date": "2026-12-26",
+        "price_man": 23000.0
+      },
+      {
+        "date": "2026-12-27",
+        "price_man": 23000.0
       }
     ]
   },
-  "updated_at": "2026-12-25T17:26:57+00:00"
+  "updated_at": "2026-12-26T16:29:22+00:00"
 }
