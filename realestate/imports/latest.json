@@ -759,7 +759,7 @@
       "ward": "品川区"
     },
     {
-      "address": "東急目黒線 武蔵小山駅 徒歩6分 東京都品川区小山2丁目3-10 建築年 (築年数) 1951年04月(築76年) 現況 空家 主要採光面 - 掲載画像10枚 5日前 価格更新 閲覧済",
+      "address": "東急目黒線 武蔵小山駅 徒歩6分 東京都品川区小山2丁目3-10 建築年 (築年数) 1951年04月(築76年) 現況 空家 主要採光面 - 掲載画像10枚 6日前 価格更新 閲覧済",
       "building_sqm": 71.39,
       "built": "1951-04",
       "land_right": "所有権",
@@ -823,7 +823,7 @@
       "ward": "品川区"
     },
     {
-      "address": "都営浅草線 戸越駅 徒歩9分 東京都品川区豊町1丁目 建築年 (築年数) 1993年10月(築34年) 現況 空家 主要採光面 東 掲載画像30枚 7日前 価格更新 閲覧済",
+      "address": "都営浅草線 戸越駅 徒歩9分 東京都品川区豊町1丁目 建築年 (築年数) 1993年10月(築34年) 現況 空家 主要採光面 東 掲載画像30枚",
       "building_sqm": 89.76,
       "built": "1993-10",
       "land_right": "所有権",
@@ -903,7 +903,7 @@
       "ward": "品川区"
     },
     {
-      "address": "JR山手線 大崎駅 徒歩8分 東京都品川区大崎3丁目 建築年 (築年数) 2009年01月(築18年) 現況 空家 主要採光面 - No Image 掲載画像13枚 3日前 公開 閲覧済",
+      "address": "JR山手線 大崎駅 徒歩8分 東京都品川区大崎3丁目 建築年 (築年数) 2009年01月(築19年) 現況 空家 主要採光面 - No Image 掲載画像13枚 4日前 公開 閲覧済",
       "building_sqm": 63.26,
       "built": "2009-01",
       "land_right": "所有権",
@@ -951,7 +951,7 @@
       "ward": "品川区"
     },
     {
-      "address": "東急目黒線 西小山駅 徒歩8分 東京都品川区荏原6丁目2-3 建築年 (築年数) 2003年01月(築24年) 現況 空家 主要採光面 南西 掲載画像30枚",
+      "address": "東急目黒線 西小山駅 徒歩8分 東京都品川区荏原6丁目2-3 建築年 (築年数) 2003年01月(築25年) 現況 空家 主要採光面 南西 掲載画像30枚",
       "building_sqm": 116.82,
       "built": "2003-01",
       "land_right": "所有権",
@@ -967,18 +967,18 @@
       "ward": "品川区"
     },
     {
-      "address": "東急目黒線 武蔵小山駅 徒歩5分 東京都品川区小山4丁目8 建築年 (築年数) 2025年06月(築2年) 現況 空家 主要採光面 - 掲載画像30枚",
-      "building_sqm": 93.05,
-      "built": "2025-06",
+      "address": "東京都品川区小山4丁目8",
+      "building_sqm": null,
+      "built": null,
       "land_right": "所有権",
       "land_right_status": "freehold",
-      "land_sqm": 46.76,
-      "layout": "2SLDK",
+      "land_sqm": null,
+      "layout": null,
       "price_man": 12900.0,
       "property_type": null,
       "source": "HOME'S",
-      "station": null,
-      "title": "中古一戸建て 品川区小山4丁目 一戸建て",
+      "station": "東急目黒線 武蔵小山駅 徒歩5分 土地面積/間取り 46.76m2 2SLDK",
+      "title": "品川区小山4丁目 一戸建て",
       "url": "https://www.homes.co.jp/kodate/b-1463790003046/",
       "ward": "品川区"
     },
@@ -999,18 +999,18 @@
       "ward": "品川区"
     },
     {
-      "address": "東京都品川区北品川2丁目24",
-      "building_sqm": null,
-      "built": null,
+      "address": "京急本線 新馬場駅 徒歩5分 東京都品川区北品川2丁目24 建築年 (築年数) 1971年12月(築56年) 現況 空家 主要採光面 - 掲載画像16枚",
+      "building_sqm": 100.71,
+      "built": "1971-12",
       "land_right": "所有権",
       "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
+      "land_sqm": 49.13,
+      "layout": "5K",
       "price_man": 13500.0,
       "property_type": null,
       "source": "HOME'S",
-      "station": "京急本線 新馬場駅 徒歩5分 土地面積/間取り 49.13m2 5K",
-      "title": "品川区北品川2丁目 一戸建て",
+      "station": null,
+      "title": "中古一戸建て 品川区北品川2丁目 一戸建て",
       "url": "https://www.homes.co.jp/kodate/b-1463790002996/",
       "ward": "品川区"
     },
@@ -1095,7 +1095,7 @@
       "ward": "品川区"
     },
     {
-      "address": "JR山手線 五反田駅 徒歩9分 東京都品川区東五反田5丁目4-6 建築年 (築年数) 2020年10月(築7年) 現況 空家 主要採光面 南 掲載画像18枚 6日前 価格更新 閲覧済",
+      "address": "JR山手線 五反田駅 徒歩9分 東京都品川区東五反田5丁目4-6 建築年 (築年数) 2020年10月(築7年) 現況 空家 主要採光面 南 掲載画像18枚 7日前 価格更新 閲覧済",
       "building_sqm": 116.19,
       "built": "2020-10",
       "land_right": "所有権",
@@ -1124,22 +1124,6 @@
       "station": null,
       "title": "見学予約",
       "url": "https://www.homes.co.jp/kodate/b-1244810012623/",
-      "ward": "品川区"
-    },
-    {
-      "address": "東京都品川区大崎4丁目2",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 31900.0,
-      "property_type": null,
-      "source": "HOME'S",
-      "station": "JR山手線 五反田駅 徒歩8分 土地面積/間取り 148.76m2 4LDK",
-      "title": "品川区大崎4丁目 一戸建て",
-      "url": "https://www.homes.co.jp/kodate/b-1463790003176/",
       "ward": "品川区"
     },
     {
@@ -9938,22 +9922,6 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "東急多摩川線「矢口渡」徒歩9分",
-      "title": "多摩川2(矢口渡駅) 5280万円・6730万円",
-      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21557690/",
-      "ward": "大田区"
-    },
-    {
-      "address": "東京都大田区多摩川2",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 5280.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急多摩川線「矢口渡」徒歩9分",
       "title": "【アドキャスト】駅9分!95平米2SLDKプラン有り♪建築条件なし土地!",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21747313/",
       "ward": "大田区"
@@ -10180,22 +10148,6 @@
       "station": "京急本線「大森町」徒歩15分",
       "title": "自由設計可能な建築条件無し分譲地。京急本線「大森町」駅徒歩圏内です。",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21221466/",
-      "ward": "大田区"
-    },
-    {
-      "address": "東京都大田区大森東4",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 5530.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "京急本線「大森町」徒歩15分",
-      "title": "大森東4(大森町駅) 5530万円~5800万円",
-      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21228928/",
       "ward": "大田区"
     },
     {
@@ -12035,7 +11987,7 @@
       "source": "SUUMO",
       "station": "京急空港線「穴守稲荷」徒歩6分",
       "title": "☆東南角地×2駅利用可|12月末リフォーム完了予定の3SLDK☆",
-      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22520775/",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22534542/",
       "ward": "大田区"
     },
     {
@@ -12146,8 +12098,8 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "京急本線「雑色」徒歩9分",
-      "title": "☆リフォーム済×太陽光発電!屋上ルーフバルコニーのある家☆",
-      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22520748/",
+      "title": "新年1月4日から営業♪見学予約からご案内受付♪平日・電話可♪即日見学大歓迎",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22521932/",
       "ward": "大田区"
     },
     {
@@ -12162,8 +12114,8 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "京急本線「雑色」徒歩9分",
-      "title": "新年1月4日から営業♪見学予約からご案内受付♪平日・電話可♪即日見学大歓迎",
-      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22521932/",
+      "title": "☆リフォーム済×太陽光発電!屋上ルーフバルコニーのある家☆",
+      "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22534539/",
       "ward": "大田区"
     },
     {
@@ -15282,7 +15234,7 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "都営浅草線「西馬込」徒歩8分",
-      "title": "18畳超LDKとウッドデッキ・庭のある戸建",
+      "title": "長期優良住宅認定、2014年築の戸建て",
       "url": "https://suumo.jp/chukoikkodate/tokyo/sc_ota/nc_22372490/",
       "ward": "大田区"
     },
@@ -20658,38 +20610,6 @@
       "property_type": null,
       "source": "SUUMO",
       "station": "東急池上線「洗足池」徒歩6分",
-      "title": "■洗練された上質な空間Luxsisシリーズ■明るく開放感溢れる設計",
-      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21041850/",
-      "ward": "大田区"
-    },
-    {
-      "address": "東京都大田区南千束1",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 44800.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急池上線「洗足池」徒歩6分",
-      "title": "■洗練された上質な空間Luxsisシリーズ■明るく開放感溢れる設計",
-      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21042599/",
-      "ward": "大田区"
-    },
-    {
-      "address": "東京都大田区南千束1",
-      "building_sqm": null,
-      "built": null,
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
-      "price_man": 44800.0,
-      "property_type": null,
-      "source": "SUUMO",
-      "station": "東急池上線「洗足池」徒歩6分",
       "title": "洗足池駅歩5分×南道路整形地!敷地広々105坪超・建築条件なし",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22116757/",
       "ward": "大田区"
@@ -21175,6 +21095,38 @@
       "ward": "大田区"
     },
     {
+      "address": "東京都大田区田園調布3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": null,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「田園調布」徒歩4分",
+      "title": "■洗練された上質な空間Luxsisシリーズ■明るく開放感溢れる設計",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21041850/",
+      "ward": "大田区"
+    },
+    {
+      "address": "東京都大田区田園調布3",
+      "building_sqm": null,
+      "built": null,
+      "land_right": "所有権",
+      "land_right_status": "freehold",
+      "land_sqm": null,
+      "layout": null,
+      "price_man": null,
+      "property_type": null,
+      "source": "SUUMO",
+      "station": "東急東横線「田園調布」徒歩4分",
+      "title": "■洗練された上質な空間Luxsisシリーズ■明るく開放感溢れる設計",
+      "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21042599/",
+      "ward": "大田区"
+    },
+    {
       "address": "東京都大田区東雪谷2",
       "building_sqm": null,
       "built": null,
@@ -21319,7 +21271,7 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区久が原4",
+      "address": "東京都大田区東雪谷1",
       "building_sqm": null,
       "built": null,
       "land_right": "所有権",
@@ -21329,7 +21281,7 @@
       "price_man": null,
       "property_type": null,
       "source": "SUUMO",
-      "station": "東急池上線「久が原」徒歩9分",
+      "station": "東急池上線「洗足池」徒歩7分",
       "title": "冬休みも営業しています♪お気軽にアドキャスト上池台支店へご相談ください♪",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_21920326/",
       "ward": "大田区"
@@ -21511,7 +21463,7 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区久が原4",
+      "address": "東京都大田区東雪谷1",
       "building_sqm": null,
       "built": null,
       "land_right": "所有権",
@@ -21521,7 +21473,7 @@
       "price_man": null,
       "property_type": null,
       "source": "SUUMO",
-      "station": "東急池上線「久が原」徒歩9分",
+      "station": "東急池上線「洗足池」徒歩7分",
       "title": "冬休みも営業しています♪お気軽にアドキャスト上池台支店へご相談ください♪",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22247399/",
       "ward": "大田区"
@@ -21591,7 +21543,7 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区久が原4",
+      "address": "東京都大田区東雪谷1",
       "building_sqm": null,
       "built": null,
       "land_right": "所有権",
@@ -21601,7 +21553,7 @@
       "price_man": null,
       "property_type": null,
       "source": "SUUMO",
-      "station": "東急池上線「久が原」徒歩9分",
+      "station": "東急池上線「洗足池」徒歩7分",
       "title": "◆提携金利1.148%で融資可能◆解体後更地渡し◆建築条件なし",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22444926/",
       "ward": "大田区"
@@ -21623,7 +21575,7 @@
       "ward": "大田区"
     },
     {
-      "address": "東京都大田区久が原4",
+      "address": "東京都大田区東雪谷1",
       "building_sqm": null,
       "built": null,
       "land_right": "所有権",
@@ -21633,7 +21585,7 @@
       "price_man": null,
       "property_type": null,
       "source": "SUUMO",
-      "station": "東急池上線「久が原」徒歩9分",
+      "station": "東急池上線「洗足池」徒歩7分",
       "title": "【アドキャスト限定】駅7分&2階建て建築可能♪案内受付開始!",
       "url": "https://suumo.jp/tochi/tokyo/sc_ota/nc_22460741/",
       "ward": "大田区"
@@ -22375,17 +22327,17 @@
       "ward": "目黒区"
     },
     {
-      "address": "東急目黒線 武蔵小山駅 徒歩13分 東京都目黒区目黒本町4丁目 建築年 (築年数) 2020年08月(築7年) 現況 居住中 主要採光面 - 掲載画像23枚",
-      "building_sqm": 67.19,
-      "built": "2020-08",
+      "address": "東京都目黒区目黒本町4丁目",
+      "building_sqm": null,
+      "built": null,
       "land_right": "所有権",
       "land_right_status": "freehold",
-      "land_sqm": 51.5,
-      "layout": "2SLDK",
+      "land_sqm": null,
+      "layout": null,
       "price_man": 8780.0,
       "property_type": null,
       "source": "HOME'S",
-      "station": null,
+      "station": "東急目黒線 武蔵小山駅 徒歩13分 土地面積/間取り 51.5m2 2SLDK",
       "title": "見学予約",
       "url": "https://www.homes.co.jp/kodate/b-1491230002330/",
       "ward": "目黒区"
@@ -22439,7 +22391,7 @@
       "ward": "目黒区"
     },
     {
-      "address": "東急東横線 学芸大学駅 徒歩14分 東京都目黒区目黒本町1丁目 建築年 (築年数) 2006年09月(築21年) 現況 空家 主要採光面 南 掲載画像30枚 7日前 価格更新 閲覧済",
+      "address": "東急東横線 学芸大学駅 徒歩14分 東京都目黒区目黒本町1丁目 建築年 (築年数) 2006年09月(築21年) 現況 空家 主要採光面 南 掲載画像30枚",
       "building_sqm": 87.9,
       "built": "2006-09",
       "land_right": "所有権",
@@ -22487,7 +22439,7 @@
       "ward": "目黒区"
     },
     {
-      "address": "東急東横線 中目黒駅 徒歩11分 東京都目黒区中目黒4丁目 建築年 (築年数) 1994年01月(築33年) 現況 空家 主要採光面 南 掲載画像26枚",
+      "address": "東急東横線 中目黒駅 徒歩11分 東京都目黒区中目黒4丁目 建築年 (築年数) 1994年01月(築34年) 現況 空家 主要採光面 南 掲載画像26枚",
       "building_sqm": 81.4,
       "built": "1994-01",
       "land_right": "所有権",
@@ -22535,7 +22487,7 @@
       "ward": "目黒区"
     },
     {
-      "address": "東急目黒線 大岡山駅 徒歩10分 東京都目黒区南3丁目 建築年 (築年数) 2005年06月(築22年) 現況 居住中 主要採光面 - 掲載画像30枚 5日前 公開 閲覧済",
+      "address": "東急目黒線 大岡山駅 徒歩10分 東京都目黒区南3丁目 建築年 (築年数) 2005年06月(築22年) 現況 居住中 主要採光面 - 掲載画像30枚 6日前 公開 閲覧済",
       "building_sqm": 96.74,
       "built": "2005-06",
       "land_right": "所有権",
@@ -22551,17 +22503,17 @@
       "ward": "目黒区"
     },
     {
-      "address": "東京都目黒区東が丘1丁目",
-      "building_sqm": null,
-      "built": null,
+      "address": "東急田園都市線 駒沢大学駅 徒歩14分 東京都目黒区東が丘1丁目 建築年 (築年数) 2023年08月(築4年) 現況 空家 主要採光面 - 掲載画像30枚",
+      "building_sqm": 82.6,
+      "built": "2023-08",
       "land_right": "所有権",
       "land_right_status": "freehold",
-      "land_sqm": null,
-      "layout": null,
+      "land_sqm": 70.71,
+      "layout": "1SLDK",
       "price_man": 11980.0,
       "property_type": null,
       "source": "HOME'S",
-      "station": "東急田園都市線 駒沢大学駅 徒歩14分 土地面積/間取り 70.71m2 1SLDK",
+      "station": null,
       "title": "資料請求",
       "url": "https://www.homes.co.jp/kodate/b-35007350000042/",
       "ward": "目黒区"
@@ -22599,7 +22551,7 @@
       "ward": "目黒区"
     },
     {
-      "address": "東急東横線 祐天寺駅 徒歩12分 東京都目黒区中目黒5丁目 建築年 (築年数) 1998年01月(築29年) 現況 居住中 主要採光面 - 掲載画像10枚",
+      "address": "東急東横線 祐天寺駅 徒歩12分 東京都目黒区中目黒5丁目 建築年 (築年数) 1998年01月(築30年) 現況 居住中 主要採光面 - 掲載画像10枚",
       "building_sqm": 61.53,
       "built": "1998-01",
       "land_right": "所有権",
@@ -22628,22 +22580,6 @@
       "station": null,
       "title": "中古一戸建て 平置き駐車場付・目黒区原町二丁目戸建",
       "url": "https://www.homes.co.jp/kodate/b-1445580000267/",
-      "ward": "目黒区"
-    },
-    {
-      "address": "東急東横線 学芸大学駅 徒歩14分 東京都目黒区碑文谷2丁目 建築年 (築年数) 2009年07月(築18年) 現況 空家 主要採光面 - 掲載画像21枚",
-      "building_sqm": 106.59,
-      "built": "2009-07",
-      "land_right": "所有権",
-      "land_right_status": "freehold",
-      "land_sqm": 77.35,
-      "layout": "2SLDK",
-      "price_man": 13000.0,
-      "property_type": null,
-      "source": "HOME'S",
-      "station": null,
-      "title": "資料請求",
-      "url": "https://www.homes.co.jp/kodate/b-37263970000008/",
       "ward": "目黒区"
     },
     {
@@ -22791,7 +22727,7 @@
       "ward": "目黒区"
     },
     {
-      "address": "JR山手線 目黒駅 徒歩8分 東京都目黒区下目黒2丁目 建築年 (築年数) 1990年02月(築37年) 現況 空家 主要採光面 - 掲載画像20枚 7日前 価格更新 閲覧済",
+      "address": "JR山手線 目黒駅 徒歩8分 東京都目黒区下目黒2丁目 建築年 (築年数) 1990年02月(築37年) 現況 空家 主要採光面 - 掲載画像20枚",
       "building_sqm": 80.57,
       "built": "1990-02",
       "land_right": "所有権",
@@ -32951,5 +32887,5 @@
       "ward": "目黒区"
     }
   ],
-  "observed_at": "2026-12-30T21:50:07+00:00"
+  "observed_at": "2026-12-31T17:57:45+00:00"
 }
