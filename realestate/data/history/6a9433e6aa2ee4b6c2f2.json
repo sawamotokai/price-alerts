@@ -1,6 +1,6 @@
 {
   "id": "6a9433e6aa2ee4b6c2f2",
-  "property_id": "d8a7dcab9f3ff23a5eed",
+  "property_id": "f55aac5cef52c7a28d9f",
   "series": {
     "HOME'S": [
       {
@@ -150,8 +150,12 @@
       {
         "date": "2026-12-31",
         "price_man": 12600.0
+      },
+      {
+        "date": "2027-01-01",
+        "price_man": 12600.0
       }
     ]
   },
-  "updated_at": "2026-12-30T21:59:17+00:00"
+  "updated_at": "2026-12-31T18:00:22+00:00"
 }
